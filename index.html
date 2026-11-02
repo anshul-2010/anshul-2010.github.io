@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Anshul Bagaria · Reliable and Interpretable AI for Medicine</title>
-  <meta name="description" content="Anshul Bagaria is a Research Associate at the Centre for Responsible AI, IIT Madras, working on the reliability and interpretability of AI in medicine.">
+  <title>Anshul Bagaria · Representations, Alignment &amp; Interpretability</title>
+  <meta name="description" content="Anshul Bagaria is a Research Associate at the Centre for Responsible AI, IIT Madras, working on representation learning, multimodal alignment, interpretability and the evaluation of AI systems.">
   <meta name="author" content="Anshul Bagaria">
 
   <meta property="og:title" content="Anshul Bagaria">
-  <meta property="og:description" content="Reliability and interpretability of AI in medicine. Research Associate, Centre for Responsible AI, IIT Madras.">
+  <meta property="og:description" content="Representation learning, multimodal alignment, interpretability and evaluation. Research Associate, Centre for Responsible AI, IIT Madras.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://anshul-2010.github.io/">
 
@@ -24,11 +24,12 @@
       var saved = localStorage.getItem("theme");
       var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
       document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+      document.documentElement.classList.add("js");
     })();
   </script>
 </head>
 
-<body>
+<body class="home">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <div class="layout">
@@ -44,16 +45,14 @@
         <p class="role">Research Associate<br>Centre for Responsible AI<br>IIT Madras</p>
 
         <nav class="nav" aria-label="Site">
-          <a class="nav-page current" href="./" aria-current="page">Home</a>
+          <a class="nav-page current" href="index.html" aria-current="page">Home</a>
           <div class="subnav" aria-label="Sections">
             <a href="#about">About</a>
-            <a href="#news">News</a>
             <a href="#research">Research</a>
             <a href="#publications">Publications</a>
-            <a href="#experience">Experience</a>
-            <a href="#teaching">Teaching</a>
-            <a href="#honors">Honors</a>
-            <a href="#beyond">Beyond</a>
+            <a href="#news">News</a>
+            <a href="#path">Path</a>
+            <a href="#more">Teaching &amp; honors</a>
           </div>
           <a class="nav-page" href="publications.html">Publications</a>
           <a class="nav-page" href="projects.html">Projects</a>
@@ -80,293 +79,221 @@
 
       <!-- About -->
       <section id="about" class="section intro">
-        <p class="eyebrow">Reliable &amp; interpretable AI for medicine</p>
+        <p class="eyebrow">Representation learning · Multimodal alignment · Interpretability · Evaluation</p>
 
         <blockquote class="thesis">
-          When a model gives an answer, what have we actually learned, what evidence supports it,
+          When a model gives an answer, what has it actually learned, what evidence supports it,
           and can the people it affects trust&nbsp;it?
         </blockquote>
 
-        <div class="prose">
+        <div class="prose lead">
           <p>
-            I am a Research Associate at the
-            <a href="https://cerai.iitm.ac.in/">Centre for Responsible AI</a>, IIT Madras,
-            working with <a href="https://www.cse.iitm.ac.in/~ravi/">Prof. Balaraman Ravindran</a>.
-            I study how language models, and the language models we use to evaluate them, behave
-            when the stakes are clinical: whether they respond to a patient's acuity with appropriate caution,
-            and whether an AI judge's blind spots can be read from its internal representations
-            rather than only from its verdicts.
+            I am a Research Associate at the <a href="https://cerai.iitm.ac.in/">Centre for Responsible AI</a>, IIT Madras,
+            working with <a href="https://www.cse.iitm.ac.in/~ravi/">Prof. Balaraman Ravindran</a>. I study what neural
+            networks represent and whether we can trust what they tell us: how internal representations are organised,
+            how vision and language align, and how far automated evaluation can be relied on.
           </p>
           <p>
-            I came to this from an unusual direction. I trained in <em>biological engineering</em> at IIT Madras
-            and entered without a computer-science background, then moved into computation through electronics,
-            medical imaging and computer vision, and from there into machine learning, language models and
-            interpretability. That path still shapes the questions I ask. From antimicrobial resistance to
-            medical LLMs, I care less about whether a model is accurate on average and more about what it has
-            learned, and for whom it fails.
-          </p>
-          <p>
-            Alongside research, I build a personal health agent at <strong>Aamrut</strong> and compliance AI
-            for drug manufacturers at <strong>Tiralis</strong>. My first-author paper on rubric artifacts in
-            LLM-as-a-judge evaluation appeared at <strong>EMNLP&nbsp;2026</strong> (Main Conference).
+            I trained as a biological engineer, so medicine and biology are where I test these ideas, where a confident
+            wrong answer costs the most.
           </p>
         </div>
 
-        <!-- Trajectory: biology → imaging → ML → interpretability -->
-        <ol class="trajectory" aria-label="Research trajectory">
-          <li><span class="t-year">2021</span><span class="t-label">Biological engineering</span></li>
-          <li><span class="t-year">2022</span><span class="t-label">Vision &amp; medical imaging</span></li>
-          <li><span class="t-year">2024</span><span class="t-label">Machine learning &amp; privacy</span></li>
-          <li><span class="t-year">2025</span><span class="t-label">Medical LLMs &amp; interpretability</span></li>
+        <p class="actions">
+          <a class="btn btn--solid" href="projects.html">Explore projects</a>
+          <a class="btn" href="publications.html">Publications</a>
+          <a class="btn" href="Anshul_Bagaria_Detailed_CV.pdf">CV</a>
+        </p>
+
+        <!-- Currently -->
+        <div class="now">
+          <p class="now-label">Currently</p>
+          <ul>
+            <li>
+              <span class="now-role">Research Associate, <strong>CeRAI, IIT Madras</strong></span>
+              <span class="now-what">The representation space of LLM judges: reading an evaluator's blind spots from its internals.</span>
+            </li>
+            <li>
+              <span class="now-role">AI Research Engineer, <strong>Aamrut</strong></span>
+              <span class="now-what">A grounded personal health agent, and interpretable multimodal reasoning with KAN concept circuits.</span>
+            </li>
+            <li>
+              <span class="now-role">LLM Engineer, <strong>Tiralis</strong></span>
+              <span class="now-what">Turning pharmaceutical quality systems into auditable knowledge graphs.</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Research -->
+      <section id="research" class="section">
+        <h2 class="section-title">Research</h2>
+
+        <div class="areas">
+          <article class="area" data-lane="vision">
+            <h3>Representation learning</h3>
+            <p>What a network encodes, and how that geometry shapes its behaviour: features that survive a change of scanner or modality, and concepts that are never stored in one place.</p>
+            <p class="chips">
+              <a href="projects.html#severity">Severity bias</a>
+              <a href="projects.html#mri">Cross-modality MRI</a>
+              <a href="projects.html#ct">Domain-invariant CT</a>
+            </p>
+          </article>
+
+          <article class="area" data-lane="lang">
+            <h3>Multimodal alignment</h3>
+            <p>Where vision and language actually meet: whether models ground a relation in the scene or just prefer a word, and whether their explanations point at real visual evidence.</p>
+            <p class="chips">
+              <a href="projects.html#ria">Spatial grounding in VLMs</a>
+              <a href="projects.html#insight">INSIGHT</a>
+            </p>
+          </article>
+
+          <article class="area" data-lane="bio">
+            <h3>Interpretability</h3>
+            <p>Explanations that hold up to tests: higher-order attributions, probes of internal representations, and models whose features recover known biology.</p>
+            <p class="chips">
+              <a href="projects.html#ria">Relational attribution</a>
+              <a href="projects.html#amr">AMR-MoEGA</a>
+            </p>
+          </article>
+
+          <article class="area" data-lane="ml">
+            <h3>Evaluation &amp; reliability</h3>
+            <p>Whether the tools that judge AI can themselves be trusted, and which failures disappear inside an aggregate score.</p>
+            <p class="chips">
+              <a href="projects.html#judge">LLM-as-a-judge</a>
+              <a href="projects.html#severity">Hidden by accuracy</a>
+            </p>
+          </article>
+        </div>
+
+        <p class="more"><a href="projects.html">All 17 projects, on a timeline</a></p>
+      </section>
+
+      <!-- Publications -->
+      <section id="publications" class="section">
+        <h2 class="section-title">Selected publications</h2>
+
+        <ol class="pub-list">
+          <li>
+            <span class="pl-venue pl-venue--hi">EMNLP '26</span>
+            <div>
+              <a class="pl-title" href="publications.html#judging-llm-as-a-judge">Judging LLM-as-a-Judge: Concerning Rubric Artifacts in LLM-based Automated Text Generation Evaluation</a>
+              <p class="pl-authors"><span class="me">A. Bagaria</span>, S. S. Sundaram, G. S. Krishnan, B. Ravindran · Main Conference</p>
+              <p class="pl-links"><a href="https://github.com/anshul-2010/JudgingLLM-as-a-Judge">code</a></p>
+            </div>
+          </li>
+          <li>
+            <span class="pl-venue">arXiv '25</span>
+            <div>
+              <a class="pl-title" href="publications.html#insight">INSIGHT: An Interpretable Neural Vision-Language Framework for Reasoning of Generative Artifacts</a>
+              <p class="pl-authors"><span class="me">A. Bagaria</span> · sole author</p>
+              <p class="pl-links"><a href="https://arxiv.org/abs/2511.22351">arXiv</a><a href="https://github.com/anshul-2010/INSIGHT">code</a></p>
+            </div>
+          </li>
+          <li>
+            <span class="pl-venue">arXiv '25</span>
+            <div>
+              <a class="pl-title" href="publications.html#amr-moega">AMR-MoEGA: Antimicrobial Resistance Prediction using Mixture of Experts and Genetic Algorithms</a>
+              <p class="pl-authors"><span class="me">A. Bagaria</span> · sole author</p>
+              <p class="pl-links"><a href="https://arxiv.org/abs/2511.12223">arXiv</a><a href="https://github.com/anshul-2010/AMR-MoEGA">code</a></p>
+            </div>
+          </li>
         </ol>
 
-        <dl class="facts">
-          <div><dt>Education</dt><dd>B.Tech. (Hons.) Biological Engineering &amp; M.Tech. Data Science, IIT Madras, 2026. CGPA 9.00/10</dd></div>
-          <div><dt>Thesis</dt><dd><em>Quantifying and Mitigating Severity Bias in Clinical Text Generated by LLMs</em>. INAE national finalist</dd></div>
-        </dl>
+        <p class="more"><a href="publications.html">Abstracts and BibTeX</a></p>
       </section>
 
       <!-- News -->
       <section id="news" class="section">
         <h2 class="section-title">News</h2>
         <ul class="news">
-          <li><time>Oct 2026</time><span>Presented <em>Judging LLM-as-a-Judge</em> as a poster at <strong>EMNLP 2026</strong>, Budapest.</span></li>
-          <li><time>Sep 2026</time><span>Joined the Centre for Responsible AI, IIT Madras, as a Research Associate, continuing my thesis work with Prof. Ravindran.</span></li>
-          <li><time>Aug 2026</time><span>Started as LLM Engineer at Tiralis, building compliance knowledge graphs for pharmaceutical manufacturers.</span></li>
-          <li><time>Jul 2026</time><span>Graduated from IIT Madras (Dual Degree, CGPA 9.00) and joined Aamrut as AI Research Engineer.</span></li>
-          <li><time>2026</time><span>Master's thesis selected as a <strong>national finalist</strong> for the INAE Innovative Students Project Award.</span></li>
-          <li><time>2026</time><span>Received the <strong>Best Teaching Assistant Award</strong> at IIT Madras for 2025–26.</span></li>
-          <li><time>Nov 2025</time><span>Released two sole-author preprints: <em>INSIGHT</em> and <em>AMR-MoEGA</em>.</span></li>
+          <li><time>Oct 2026</time><span>Presented <a href="publications.html#judging-llm-as-a-judge"><em>Judging LLM-as-a-Judge</em></a> at <strong>EMNLP 2026</strong>, Budapest.</span></li>
+          <li><time>Sep 2026</time><span>Joined CeRAI, IIT Madras, as a Research Associate.</span></li>
+          <li><time>Jul 2026</time><span>Graduated from IIT Madras; joined Aamrut, and Tiralis in August.</span></li>
+          <li><time>2026</time><span>Thesis named a <strong>national finalist</strong> for the INAE Innovative Students Project Award; <strong>Best Teaching Assistant Award</strong>, IIT Madras.</span></li>
+          <li><time>Nov 2025</time><span>Two sole-author preprints: <a href="projects.html#insight"><em>INSIGHT</em></a> and <a href="projects.html#amr"><em>AMR-MoEGA</em></a>.</span></li>
         </ul>
       </section>
 
-      <!-- Research -->
-      <section id="research" class="section">
-        <h2 class="section-title">Research</h2>
-        <p class="section-lede">
-          Three threads, one concern: making the behaviour of AI systems in medicine measurable, explainable and honest about its limits.
-        </p>
+      <!-- Path -->
+      <section id="path" class="section">
+        <h2 class="section-title">Path</h2>
 
-        <div class="themes">
-          <article class="theme">
-            <span class="theme-num">i.</span>
-            <h3>Severity-aware evaluation of medical LLMs</h3>
-            <p>
-              I introduced <em>severity bias</em>: whether medical language models respond with appropriate caution
-              as a patient's clinical acuity rises. On HealthBench, models shift their behaviour systematically with
-              severity and ambiguity, and these effects stay hidden under aggregate accuracy. Representation-geometry
-              and perturbation analyses suggest severity is not stored as a single concept; it emerges from interactions
-              between clinical context and severity cues. Severity-aware inference strategies improve correctness
-              without retraining.
-            </p>
-          </article>
-
-          <article class="theme">
-            <span class="theme-num">ii.</span>
-            <h3>Trustworthy automated evaluation</h3>
-            <p>
-              LLM judges increasingly decide what counts as a good answer. I showed that evaluation rubrics themselves
-              carry signals that sway these judges, so bias can enter through the tools used to evaluate AI
-              (EMNLP&nbsp;2026). I now study the representation space of LLM judges: why they disagree, why they
-              reverse their own evaluations, and whether their capabilities can be read from the inside.
-            </p>
-          </article>
-
-          <article class="theme">
-            <span class="theme-num">iii.</span>
-            <h3>Interpretable models for biology and health</h3>
-            <p>
-              Models built to explain, not only to predict: antimicrobial-resistance prediction whose key features
-              recover known resistance genes (<em>acrR</em>, <em>soxS</em>, <em>marA</em>); vision-language detection
-              of generated images grounded in visible artifacts; and, at Aamrut, KAN-based concept circuits that make
-              a model's representation of a patient inspectable.
-            </p>
-          </article>
-        </div>
-        <p class="more"><a href="projects.html">All research and projects</a></p>
-      </section>
-
-      <!-- Publications -->
-      <section id="publications" class="section">
-        <h2 class="section-title">Publications</h2>
-
-        <ol class="pubs">
-          <li class="pub featured">
-            <div class="pub-venue"><span class="venue">EMNLP</span><span class="venue-year">2026</span></div>
-            <div class="pub-body">
-              <h3 class="pub-title">Judging LLM-as-a-Judge: Concerning Rubric Artifacts in LLM-based Automated Text Generation Evaluation</h3>
-              <p class="pub-authors"><span class="me">Anshul Bagaria</span>, S. S. Sundaram, G. S. Krishnan, Balaraman Ravindran</p>
-              <p class="pub-meta">Empirical Methods in Natural Language Processing, <strong>Main Conference</strong>. Poster, Budapest, Oct 2026.</p>
-              <p class="pub-summary">A rubric-only probing framework showing that evaluation rubrics themselves carry signals that sway LLM judges.</p>
-              <p class="pub-links"><a href="https://github.com/anshul-2010/JudgingLLM-as-a-Judge">Code</a></p>
-            </div>
+        <ol class="path">
+          <li class="path-now">
+            <span class="path-when">2026–</span>
+            <span class="path-what"><strong>Research Associate</strong>, Centre for Responsible AI, IIT Madras</span>
           </li>
-
-          <li class="pub">
-            <div class="pub-venue"><span class="venue">arXiv</span><span class="venue-year">2025</span></div>
-            <div class="pub-body">
-              <h3 class="pub-title">INSIGHT: An Interpretable Neural Vision-Language Framework for Reasoning of Generative Artifacts</h3>
-              <p class="pub-authors"><span class="me">Anshul Bagaria</span> <span class="muted">· sole author</span></p>
-              <p class="pub-summary">Detects AI-generated or manipulated images and explains each verdict by grounding it in visible artifacts. AUROC 95.9 (ProGAN), 91.9 (CASIA), 85.7 (DFDC).</p>
-              <p class="pub-links"><a href="https://arxiv.org/abs/2511.22351">arXiv:2511.22351</a><a href="https://github.com/anshul-2010/INSIGHT">Code</a></p>
-            </div>
+          <li>
+            <span class="path-when">2021–26</span>
+            <span class="path-what"><strong>B.Tech. (Hons.) Biological Engineering &amp; M.Tech. Data Science</strong>, IIT Madras · CGPA 9.00/10
+              <span class="path-note">Thesis on severity bias in medical LLMs <a href="projects.html#severity">→</a></span></span>
           </li>
-
-          <li class="pub">
-            <div class="pub-venue"><span class="venue">arXiv</span><span class="venue-year">2025</span></div>
-            <div class="pub-body">
-              <h3 class="pub-title">AMR-MoEGA: Antimicrobial Resistance Prediction using Mixture of Experts and Genetic Algorithms</h3>
-              <p class="pub-authors"><span class="me">Anshul Bagaria</span> <span class="muted">· sole author</span></p>
-              <p class="pub-summary">Predicts antimicrobial resistance in <em>E. coli</em> from genomic data (AUC 0.95, MCC 0.87), with features that point to known resistance genes.</p>
-              <p class="pub-links"><a href="https://arxiv.org/abs/2511.12223">arXiv:2511.12223</a><a href="https://github.com/anshul-2010/AMR-MoEGA">Code</a></p>
-            </div>
+          <li>
+            <span class="path-when">2025</span>
+            <span class="path-what">Quant Analyst intern, Wells Fargo <span class="path-note">causal uplift modelling <a href="projects.html#uplift">→</a></span></span>
+          </li>
+          <li>
+            <span class="path-when">2024</span>
+            <span class="path-what">Research, Dept. of Data Science &amp; AI, IIT Madras <span class="path-note">differentially private Adam <a href="projects.html#dp-adam">→</a></span></span>
+          </li>
+          <li>
+            <span class="path-when">2023–24</span>
+            <span class="path-what">Young Research Fellow, IIT Madras · 1 of 28 <span class="path-note">cross-modality MRI <a href="projects.html#mri">→</a></span></span>
+          </li>
+          <li>
+            <span class="path-when">2023</span>
+            <span class="path-what">Research intern, BioMedIA Lab, IISc <span class="path-note">domain-invariant CT <a href="projects.html#ct">→</a></span></span>
+          </li>
+          <li>
+            <span class="path-when">2022–24</span>
+            <span class="path-what">Systems biology, genomics and genetics labs, IIT Madras <span class="path-note">RL-dFBA <a href="projects.html#dfba">→</a> · scRNA-seq <a href="projects.html#osf">→</a> · seed phenotyping <a href="projects.html#seeds">→</a></span></span>
+          </li>
+          <li>
+            <span class="path-when">2022–23</span>
+            <span class="path-what">ML Developer intern, SiddhaAI <span class="path-note">first work on AI in medicine <a href="projects.html#retinopathy">→</a></span></span>
           </li>
         </ol>
-        <p class="more"><a href="publications.html">Abstracts and BibTeX</a></p>
+
+        <p class="more"><a href="Anshul_Bagaria_Detailed_CV.pdf">Full CV (PDF)</a></p>
       </section>
 
-      <!-- Experience -->
-      <section id="experience" class="section">
-        <h2 class="section-title">Experience</h2>
+      <!-- Teaching, honors, beyond -->
+      <section id="more" class="section">
+        <h2 class="section-title">Teaching &amp; honors</h2>
 
-        <h3 class="subhead">Current</h3>
-        <ul class="entries">
-          <li class="entry">
-            <div class="entry-head">
-              <h4>Centre for Responsible AI, IIT Madras</h4>
-              <span class="date">Sep 2026 – present</span>
-            </div>
-            <p class="entry-role">Research Associate · with Prof. Balaraman Ravindran</p>
-            <p>The representation space of LLM judges: reading an evaluator's capabilities and blind spots from its internals, close to mechanistic interpretability.</p>
-          </li>
-          <li class="entry">
-            <div class="entry-head">
-              <h4>Aamrut</h4>
-              <span class="date">Jul 2026 – present</span>
-            </div>
-            <p class="entry-role">AI Research Engineer · US-based healthcare AI</p>
-            <p>Building AyuOS, a privacy-conscious personal health agent that unifies records, wearables, biomarkers and genomics, with answers grounded in PubMed and evidence it can cite. Leading a research track on interpretable multimodal reasoning with KAN/HyperKAN concept circuits.</p>
-          </li>
-          <li class="entry">
-            <div class="entry-head">
-              <h4>Tiralis</h4>
-              <span class="date">Aug 2026 – present</span>
-            </div>
-            <p class="entry-role">LLM Engineer · compliance AI for pharmaceutical &amp; biologics manufacturers</p>
-            <p>Building the ingestion pipeline that turns quality-system documents into a queryable knowledge graph, and the human-review platform that checks every extracted record. The system may never say "compliant", only "no gap found within the modelled scope".</p>
-          </li>
-        </ul>
-
-        <h3 class="subhead">Research</h3>
-        <ul class="entries compact">
-          <li class="entry">
-            <div class="entry-head"><h4>Master's Thesis, Centre for Responsible AI, IIT Madras</h4><span class="date">2025 – 2026</span></div>
-            <p class="entry-role">Severity bias in medical LLMs · Prof. Balaraman Ravindran</p>
-          </li>
-          <li class="entry">
-            <div class="entry-head"><h4>Department of Data Science and AI, IIT Madras</h4><span class="date">2024</span></div>
-            <p class="entry-role">Differentially private optimization · Dr. Krishna Pillutla</p>
-            <p>Extended correlated-noise mechanisms (BLT) from SGD to Adam: 12% lower gradient variance, up to 8% higher accuracy at ε ≤ 2.</p>
-          </li>
-          <li class="entry">
-            <div class="entry-head"><h4>Young Research Fellowship, IIT Madras</h4><span class="date">2023 – 2024</span></div>
-            <p class="entry-role">Cross-modality brain MRI segmentation · Prof. Arun K. Thittai</p>
-            <p>Unsupervised T1→T2 adaptation for vestibular schwannoma and cochlea segmentation, using causality-guided augmentation to separate anatomy from modality-specific cues. One of 28 fellows selected from 250+.</p>
-          </li>
-          <li class="entry">
-            <div class="entry-head"><h4>BioMedIA Lab, Indian Institute of Science</h4><span class="date">2023</span></div>
-            <p class="entry-role">Domain-invariant multi-organ CT segmentation · Dr. Vaanathi Sundaresan</p>
-            <p>Test-time domain adaptation with contrastive alignment and adversarial translation, for segmentation that holds across scanners and hospitals.</p>
-          </li>
-          <li class="entry">
-            <div class="entry-head"><h4>Computational Systems Biology Lab, IIT Madras</h4><span class="date">2024</span></div>
-            <p class="entry-role">RL-driven dynamic flux balance analysis · Dr. Karthik Raman</p>
-          </li>
-          <li class="entry">
-            <div class="entry-head"><h4>Systems Biotechnology &amp; Cellular Engineering Lab, IIT Madras</h4><span class="date">2024</span></div>
-            <p class="entry-role">Single-cell RNA-seq of oral submucous fibrosis · Dr. Meiyappan Lakshmanan</p>
-          </li>
-          <li class="entry">
-            <div class="entry-head"><h4>Developmental Genetics Laboratory, IIT Madras</h4><span class="date">2022 – 2023</span></div>
-            <p class="entry-role">Automated <em>Arabidopsis</em> seed phenotyping · Dr. R. Baskar</p>
-          </li>
-        </ul>
-
-        <h3 class="subhead">Industry</h3>
-        <ul class="entries compact">
-          <li class="entry">
-            <div class="entry-head"><h4>Wells Fargo, Consumer Model Development Center</h4><span class="date">2025</span></div>
-            <p class="entry-role">Quant Analyst intern · causal inference and heterogeneous treatment effects</p>
-          </li>
-          <li class="entry">
-            <div class="entry-head"><h4>SiddhaAI</h4><span class="date">2022 – 2023</span></div>
-            <p class="entry-role">ML Developer intern · multimodal diabetic retinopathy screening</p>
-          </li>
-        </ul>
-      </section>
-
-      <!-- Teaching & Service -->
-      <section id="teaching" class="section">
-        <h2 class="section-title">Teaching &amp; Community</h2>
-
-        <p class="epigraph">"Helping someone learn begins with understanding how they think: listen, adapt, and meet them where they are."</p>
-
-        <ul class="entries compact">
-          <li class="entry">
-            <div class="entry-head"><h4>Teaching Assistant, Differential Privacy in AI</h4><span class="date">Spring 2026</span></div>
-            <p>Tutorials on automatic differentiation and DP-SGD; designed assignments and Gradescope autograders; maintained the course website and reading list.</p>
-          </li>
-          <li class="entry">
-            <div class="entry-head"><h4>Teaching Assistant, Programming &amp; Data Structures</h4><span class="date">Fall 2025</span></div>
-            <p>Autograded assignments, interactive quizzes and extra tutorials for the hardest concepts. <strong>Best Teaching Assistant Award, 2025–26.</strong></p>
-          </li>
-          <li class="entry">
-            <div class="entry-head"><h4>Strategist, AI Club, Centre for Innovation, IIT Madras</h4><span class="date">2023 – 2024</span></div>
-            <p>Led 50+ students on AI projects with industry, NGOs and faculty. Started campus-wide knowledge-transfer sessions and the <em>Model Zoo</em>, a hands-on series on coding core models from scratch.</p>
-          </li>
-          <li class="entry">
-            <div class="entry-head"><h4>Computer Vision &amp; Intelligence Club, IIT Madras</h4></div>
-            <p>Worked with a hospital on spinal cord image segmentation: met doctors to understand where their work was hardest, then built tools to ease it.</p>
-          </li>
-          <li class="entry">
-            <div class="entry-head"><h4>Event Lead, Generative AI Workshop, Shaastra</h4><span class="date">2022 – 2023</span></div>
-            <p>Ran a hands-on workshop for 100+ participants; designed branding and installations for a festival of 10,000+ visitors.</p>
-          </li>
-        </ul>
-      </section>
-
-      <!-- Honors -->
-      <section id="honors" class="section">
-        <h2 class="section-title">Honors</h2>
-        <ul class="honors">
-          <li><span class="h-year">2026</span><span><strong>National Finalist</strong>, INAE Innovative Students Project Award, Indian National Academy of Engineering</span></li>
-          <li><span class="h-year">2025–26</span><span><strong>Best Teaching Assistant Award</strong>, IIT Madras</span></li>
-          <li><span class="h-year">2023</span><span><strong>Young Research Fellowship</strong>, IIT Madras · 1 of 28 from 250+</span></li>
-          <li><span class="h-year">2022, 23</span><span><strong>Bronze medals</strong>, Inter-IIT Tech Meet 11.0 (ISRO Chandrayaan-2) and 12.0 (Adobe Research)</span></li>
-          <li><span class="h-year">2021</span><span><strong>JEE Advanced</strong>, top 0.7% of about one million candidates</span></li>
-          <li><span class="h-year">2019</span><span>Qualified the Pre-Regional and Regional Mathematical Olympiads</span></li>
-        </ul>
-      </section>
-
-      <!-- Beyond research -->
-      <section id="beyond" class="section">
-        <h2 class="section-title">Beyond Research</h2>
-        <div class="prose">
-          <p>
-            Badminton has been a constant since childhood, first inspired by Lin Dan and Lee Chong Wei. I was selected for the
-            National Sports Organization at IIT Madras (1 of 15 from 200+) and won gold at the Inter-Hostel and
-            Inter-Department championships. I still play regularly.
-          </p>
-          <p>
-            I play rapid and blitz chess (1700+ on Lichess), draw portraits, and make small pieces of art from things others
-            throw away: stones, shells, bottles. Dance, music and late-evening walks are how I reset.
-          </p>
+        <div class="split">
+          <div>
+            <h3 class="subhead">Teaching &amp; community</h3>
+            <ul class="plain">
+              <li><strong>TA, Differential Privacy in AI</strong> (2026) and <strong>Programming &amp; Data Structures</strong> (2025)</li>
+              <li><strong>Strategist, AI Club</strong>, IIT Madras: led 50+ students; started the <em>Model Zoo</em></li>
+              <li><strong>Generative AI workshop</strong> lead, Shaastra: 100+ participants</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="subhead">Honors</h3>
+            <ul class="plain">
+              <li><strong>INAE</strong> Innovative Students Project Award, national finalist, 2026</li>
+              <li><strong>Best Teaching Assistant Award</strong>, IIT Madras, 2025–26</li>
+              <li><strong>Young Research Fellowship</strong>, 1 of 28 from 250+, 2023</li>
+              <li><strong>Inter-IIT Tech Meet</strong> bronze ×2 (ISRO, Adobe Research)</li>
+              <li><strong>JEE Advanced</strong>, top 0.7%, 2021</li>
+            </ul>
+          </div>
         </div>
+
+        <p class="beyond">
+          Away from the desk: competitive badminton (gold at IIT Madras inter-hostel and inter-department championships),
+          rapid chess at 1700+ on Lichess, and portraits and small pieces of art made from stones, shells and bottles.
+        </p>
       </section>
 
       <footer class="footer">
         <p>© <span id="year">2026</span> Anshul Bagaria · Chennai, India</p>
-        <p class="muted">Last updated November 2026</p>
+        <p class="muted">Set in Newsreader &amp; IBM Plex Sans · Updated November 2026</p>
       </footer>
     </main>
   </div>
