@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><rect width="320" height="200" fill="#f3f1ea"/><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14424f"/></marker></defs>
+<ellipse cx="92" cy="96" rx="56" ry="64" fill="#14424f"/>
+<path d="M92 36v120" stroke="#f3f1ea" stroke-width="1.5" opacity=".5"/>
+<path d="M58 76c10-10 22-10 30 0M98 76c10-10 22-10 30 0M58 116c10 10 22 10 30 0M98 116c10 10 22 10 30 0" fill="none" stroke="#f3f1ea" opacity=".35" stroke-width="1.5"/>
+<circle cx="120" cy="108" r="9" fill="#c4553b"/>
+<path d="M156 96h22" stroke="#14424f" stroke-width="1.5" marker-end="url(#a)"/>
+<ellipse cx="236" cy="96" rx="56" ry="64" fill="#fff" stroke="#14424f" stroke-width="1.5"/>
+<path d="M236 36v120" stroke="#14424f" opacity=".25"/>
+<path d="M202 76c10-10 22-10 30 0M242 76c10-10 22-10 30 0M202 116c10 10 22 10 30 0M242 116c10 10 22 10 30 0" fill="none" stroke="#14424f" opacity=".3" stroke-width="1.5"/>
+<circle cx="264" cy="108" r="9" fill="none" stroke="#c4553b" stroke-width="2" stroke-dasharray="3 2"/>
+<text x="92" y="185" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10" letter-spacing="1" fill="#6b767c">T1</text>
+<text x="236" y="185" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10" letter-spacing="1" fill="#6b767c">T2</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><rect width="320" height="200" fill="#f3f1ea"/><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14424f"/></marker></defs>
+<path d="M40 40C70 40 70 100 100 100S130 160 160 160" fill="none" stroke="#14424f" stroke-width="2"/>
+<path d="M40 160C70 160 70 100 100 100S130 40 160 40" fill="none" stroke="#c4553b" stroke-width="2"/>
+<g stroke="#2b6575" opacity=".5" stroke-width="1.5"><path d="M52 47v106M64 58v84M76 76v48M124 76v48M136 58v84M148 47v106"/></g>
+<path d="M170 100h22" stroke="#14424f" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="210" cy="100" r="11" fill="#14424f"/>
+<path d="M220 94L250 56M221 100h29M220 106L250 144" stroke="#14424f" stroke-width="1.2"/>
+<g fill="#fff" stroke="#14424f" stroke-width="1.5"><rect x="250" y="44" width="26" height="22" rx="3"/><rect x="250" y="89" width="26" height="22" rx="3"/><rect x="250" y="134" width="26" height="22" rx="3"/></g>
+<rect x="250" y="89" width="26" height="22" rx="3" fill="#c4553b" opacity=".85"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><rect width="320" height="200" fill="#f3f1ea"/><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14424f"/></marker></defs>
+<g fill="#5b4a3a" opacity=".75">
+<ellipse cx="60" cy="54" rx="9" ry="5" transform="rotate(20 60 54)"/><ellipse cx="104" cy="40" rx="9" ry="5" transform="rotate(-30 104 40)"/><ellipse cx="150" cy="62" rx="9" ry="5" transform="rotate(60 150 62)"/><ellipse cx="200" cy="44" rx="9" ry="5" transform="rotate(10 200 44)"/><ellipse cx="252" cy="58" rx="9" ry="5" transform="rotate(-50 252 58)"/>
+<ellipse cx="80" cy="100" rx="9" ry="5" transform="rotate(-10 80 100)"/><ellipse cx="130" cy="110" rx="9" ry="5" transform="rotate(40 130 110)"/><ellipse cx="180" cy="98" rx="9" ry="5" transform="rotate(-70 180 98)"/><ellipse cx="236" cy="108" rx="9" ry="5" transform="rotate(25 236 108)"/><ellipse cx="276" cy="96" rx="9" ry="5"/>
+<ellipse cx="54" cy="148" rx="9" ry="5" transform="rotate(50 54 148)"/><ellipse cx="108" cy="156" rx="9" ry="5" transform="rotate(-20 108 156)"/><ellipse cx="160" cy="146" rx="9" ry="5" transform="rotate(15 160 146)"/><ellipse cx="214" cy="158" rx="9" ry="5" transform="rotate(-40 214 158)"/><ellipse cx="264" cy="148" rx="9" ry="5" transform="rotate(70 264 148)"/>
+</g>
+<g fill="none" stroke="#c4553b" stroke-width="1.5"><circle cx="150" cy="62" r="15"/><circle cx="80" cy="100" r="15"/><circle cx="236" cy="108" r="15"/><circle cx="160" cy="146" r="15"/></g>
+<g fill="none" stroke="#14424f" stroke-width="1.2" opacity=".7"><circle cx="104" cy="40" r="15"/><circle cx="264" cy="148" r="15"/><circle cx="200" cy="44" r="15"/></g>
+</svg>

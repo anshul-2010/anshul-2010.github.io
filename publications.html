@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publications · Anshul Bagaria</title>
+  <meta name="description" content="Publications and preprints by Anshul Bagaria: LLM-as-a-judge evaluation, interpretable generative-image forensics, and antimicrobial resistance prediction.">
+  <meta name="author" content="Anshul Bagaria">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+    })();
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="layout">
+
+    <aside class="sidebar">
+      <div class="sidebar-inner">
+        <a class="monogram" href="./" aria-label="Home">AB</a>
+
+        <p class="name"><a href="./">Anshul Bagaria</a></p>
+        <p class="role">Research Associate<br>Centre for Responsible AI<br>IIT Madras</p>
+
+        <nav class="nav" aria-label="Site">
+          <a class="nav-page" href="./">Home</a>
+          <a class="nav-page current" href="publications.html" aria-current="page">Publications</a>
+          <a class="nav-page" href="projects.html">Projects</a>
+        </nav>
+
+        <ul class="links">
+          <li><a href="mailto:anshulr2010@gmail.com">Email</a></li>
+          <li><a href="Anshul_Bagaria_Detailed_CV.pdf">CV <span class="muted">(PDF)</span></a></li>
+          <li><a href="https://github.com/anshul-2010">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/anshul-bagaria">LinkedIn</a></li>
+          <!-- <li><a href="https://scholar.google.com/citations?user=XXXX">Google Scholar</a></li> -->
+        </ul>
+
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+          <span class="theme-toggle-light">Dark</span><span class="theme-toggle-dark">Light</span> mode
+        </button>
+      </div>
+    </aside>
+
+    <main id="main" class="content">
+
+      <header class="page-header">
+        <p class="eyebrow">Publications</p>
+        <h1 class="page-title">Papers &amp; preprints</h1>
+        <p class="section-lede">
+          On how far we can trust what models, and the models that evaluate them, tell us.
+          Code for every paper is public.
+        </p>
+      </header>
+
+      <section class="section">
+        <h2 class="section-title">2026</h2>
+        <ol class="pubs">
+          <li class="pub featured" id="judging-llm-as-a-judge">
+            <div class="pub-venue"><span class="venue">EMNLP</span><span class="venue-year">Main</span></div>
+            <div class="pub-body">
+              <h3 class="pub-title">Judging LLM-as-a-Judge: Concerning Rubric Artifacts in LLM-based Automated Text Generation Evaluation</h3>
+              <p class="pub-authors"><span class="me">Anshul Bagaria</span>, Sowmya S. Sundaram, Gokul S. Krishnan, Balaraman Ravindran</p>
+              <p class="pub-meta">Conference on Empirical Methods in Natural Language Processing (EMNLP 2026), Main Conference. Poster, Budapest.</p>
+              <p class="pub-links">
+                <!-- <a href="#">Paper</a> -->
+                <a href="https://github.com/anshul-2010/JudgingLLM-as-a-Judge">Code</a>
+                <a href="projects.html#judge" class="internal">Project</a>
+              </p>
+              <details class="pub-more">
+                <summary>Summary</summary>
+                <p>
+                  LLM-as-a-judge pipelines assume that a verdict comes from reasoning over a candidate response with respect to
+                  a rubric. We test this with a <em>rubric-only probe</em>: a classifier that sees only the rubric text and
+                  predicts the judge's verdict, with no access to the conversation or the response being evaluated. If the rubric
+                  only guided judgment, the probe would sit at chance. Instead it reaches a balanced accuracy of 0.80–0.88 on
+                  HealthBench, and the signal persists outside the medical domain on ResearchRubrics. Perturbation tests agree:
+                  when the response is reversed with the rubric fixed, judges flip as expected in only 37.7% of pairs, and when a
+                  criterion is reversed with the response fixed, in only 16.8–32.2%. Bias can enter automated evaluation through
+                  the rubric itself.
+                </p>
+              </details>
+              <details class="pub-more">
+                <summary>BibTeX</summary>
+                <div class="bibtex"><button class="copy" type="button">Copy</button><pre>@inproceedings{bagaria2026judging,
+  title     = {Judging {LLM}-as-a-Judge: Concerning Rubric Artifacts in
+               {LLM}-based Automated Text Generation Evaluation},
+  author    = {Bagaria, Anshul and Sundaram, Sowmya S. and
+               Krishnan, Gokul S. and Ravindran, Balaraman},
+  booktitle = {Proceedings of the 2026 Conference on Empirical Methods
+               in Natural Language Processing},
+  year      = {2026}
+}</pre></div>
+              </details>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">2025</h2>
+        <ol class="pubs">
+          <li class="pub" id="insight">
+            <div class="pub-venue"><span class="venue">arXiv</span><span class="venue-year">Preprint</span></div>
+            <div class="pub-body">
+              <h3 class="pub-title">INSIGHT: An Interpretable Neural Vision-Language Framework for Reasoning of Generative Artifacts</h3>
+              <p class="pub-authors"><span class="me">Anshul Bagaria</span> <span class="muted">· sole author</span></p>
+              <p class="pub-meta">arXiv:2511.22351, November 2025.</p>
+              <p class="pub-links">
+                <a href="https://arxiv.org/abs/2511.22351">arXiv</a>
+                <a href="https://arxiv.org/pdf/2511.22351">PDF</a>
+                <a href="https://github.com/anshul-2010/INSIGHT">Code</a>
+                <a href="projects.html#insight" class="internal">Project</a>
+              </p>
+              <details class="pub-more">
+                <summary>Abstract</summary>
+                <p>
+                  The growing realism of AI-generated images produced by recent GAN and diffusion models has intensified concerns
+                  over the reliability of visual media. Yet, despite notable progress in deepfake detection, current forensic
+                  systems degrade sharply under real-world conditions such as severe downsampling, compression, and cross-domain
+                  distribution shifts. Moreover, most detectors operate as opaque classifiers, offering little insight into why an
+                  image is flagged as synthetic, undermining trust and hindering adoption in high-stakes settings. We introduce
+                  INSIGHT (Interpretable Neural Semantic and Image-based Generative-forensic Hallucination Tracing), a unified
+                  multimodal framework for robust detection and transparent explanation of AI-generated images, even at extremely
+                  low resolutions (16×16 – 64×64). INSIGHT combines hierarchical super-resolution for amplifying subtle forensic
+                  cues without inducing misleading artifacts, Grad-CAM driven multi-scale localization to reveal spatial regions
+                  indicative of generative patterns, and CLIP-guided semantic alignment to map visual anomalies to
+                  human-interpretable descriptors. A vision-language model is then prompted using a structured ReAct +
+                  Chain-of-Thought protocol to produce consistent, fine-grained explanations, verified through a dual-stage
+                  G-Eval + LLM-as-a-judge pipeline to minimize hallucinations and ensure factuality. Across diverse domains,
+                  including animals, vehicles, and abstract synthetic scenes, INSIGHT substantially improves both detection
+                  robustness and explanation quality under extreme degradation, outperforming prior detectors and black-box VLM
+                  baselines.
+                </p>
+              </details>
+              <details class="pub-more">
+                <summary>BibTeX</summary>
+                <div class="bibtex"><button class="copy" type="button">Copy</button><pre>@misc{bagaria2025insight,
+  title         = {{INSIGHT}: An Interpretable Neural Vision-Language
+                   Framework for Reasoning of Generative Artifacts},
+  author        = {Bagaria, Anshul},
+  year          = {2025},
+  eprint        = {2511.22351},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV}
+}</pre></div>
+              </details>
+            </div>
+          </li>
+
+          <li class="pub" id="amr-moega">
+            <div class="pub-venue"><span class="venue">arXiv</span><span class="venue-year">Preprint</span></div>
+            <div class="pub-body">
+              <h3 class="pub-title">AMR-MoEGA: Antimicrobial Resistance Prediction using Mixture of Experts and Genetic Algorithms</h3>
+              <p class="pub-authors"><span class="me">Anshul Bagaria</span> <span class="muted">· sole author</span></p>
+              <p class="pub-meta">arXiv:2511.12223, November 2025.</p>
+              <p class="pub-links">
+                <a href="https://arxiv.org/abs/2511.12223">arXiv</a>
+                <a href="https://arxiv.org/pdf/2511.12223">PDF</a>
+                <a href="https://github.com/anshul-2010/AMR-MoEGA">Code</a>
+                <a href="projects.html#amr" class="internal">Project</a>
+              </p>
+              <details class="pub-more">
+                <summary>Abstract</summary>
+                <p>
+                  Antimicrobial resistance (AMR) poses a mounting global health crisis, requiring rapid and reliable prediction
+                  frameworks that capture its complex evolutionary dynamics. Traditional antimicrobial susceptibility testing
+                  (AST), while accurate, remains laborious and time-consuming, limiting its clinical scalability. Existing
+                  computational approaches, primarily reliant on single nucleotide polymorphism (SNP)-based analysis, fail to
+                  account for evolutionary drivers such as horizontal gene transfer (HGT) and genome-level interactions. This
+                  study introduces a novel Evolutionary Mixture of Experts (Evo-MoE) framework that integrates genomic sequence
+                  analysis, machine learning, and evolutionary algorithms to model and predict AMR evolution. A Mixture of Experts
+                  model, trained on labeled genomic data for multiple antibiotics, serves as the predictive core, estimating the
+                  likelihood of resistance for each genome. This model is embedded as a fitness function within a Genetic
+                  Algorithm designed to simulate AMR development across generations. Each genome, encoded as an individual in the
+                  population, undergoes mutation, crossover, and selection guided by predicted resistance probabilities. The
+                  resulting evolutionary trajectories reveal dynamic pathways of resistance acquisition, offering mechanistic
+                  insights into genomic evolution under selective antibiotic pressure. Sensitivity analysis of mutation rates and
+                  selection pressures demonstrates the model's robustness and biological plausibility. Validation against
+                  curated AMR databases and literature evidence further substantiates the framework's predictive fidelity.
+                </p>
+              </details>
+              <details class="pub-more">
+                <summary>BibTeX</summary>
+                <div class="bibtex"><button class="copy" type="button">Copy</button><pre>@misc{bagaria2025amrmoega,
+  title         = {{AMR-MoEGA}: Antimicrobial Resistance Prediction using
+                   Mixture of Experts and Genetic Algorithms},
+  author        = {Bagaria, Anshul},
+  year          = {2025},
+  eprint        = {2511.12223},
+  archivePrefix = {arXiv},
+  primaryClass  = {q-bio.PE}
+}</pre></div>
+              </details>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Theses</h2>
+        <ul class="entries compact">
+          <li class="entry">
+            <div class="entry-head"><h4>Quantifying and Mitigating Severity Bias in Clinical Text Generated by LLMs</h4><span class="date">2026</span></div>
+            <p class="entry-role">M.Tech. thesis, IIT Madras · Advisor: Prof. Balaraman Ravindran</p>
+            <p>National finalist, INAE Innovative Students Project Award 2026. <a href="projects.html#severity">Project</a></p>
+          </li>
+        </ul>
+      </section>
+
+      <footer class="footer">
+        <p>© <span id="year">2026</span> Anshul Bagaria · Chennai, India</p>
+        <p class="muted">Last updated November 2026</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

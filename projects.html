@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects · Anshul Bagaria</title>
+  <meta name="description" content="Research and projects by Anshul Bagaria: medical LLM evaluation, interpretability, vision-language models, medical imaging and computational biology.">
+  <meta name="author" content="Anshul Bagaria">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+    })();
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="layout">
+
+    <aside class="sidebar">
+      <div class="sidebar-inner">
+        <a class="monogram" href="./" aria-label="Home">AB</a>
+
+        <p class="name"><a href="./">Anshul Bagaria</a></p>
+        <p class="role">Research Associate<br>Centre for Responsible AI<br>IIT Madras</p>
+
+        <nav class="nav" aria-label="Site">
+          <a class="nav-page" href="./">Home</a>
+          <a class="nav-page" href="publications.html">Publications</a>
+          <a class="nav-page current" href="projects.html" aria-current="page">Projects</a>
+        </nav>
+
+        <ul class="links">
+          <li><a href="mailto:anshulr2010@gmail.com">Email</a></li>
+          <li><a href="Anshul_Bagaria_Detailed_CV.pdf">CV <span class="muted">(PDF)</span></a></li>
+          <li><a href="https://github.com/anshul-2010">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/anshul-bagaria">LinkedIn</a></li>
+        </ul>
+
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+          <span class="theme-toggle-light">Dark</span><span class="theme-toggle-dark">Light</span> mode
+        </button>
+      </div>
+    </aside>
+
+    <main id="main" class="content">
+
+      <header class="page-header">
+        <p class="eyebrow">Projects</p>
+        <h1 class="page-title">Research &amp; projects</h1>
+        <p class="section-lede">
+          From seeds under a microscope to the internals of language models. Select any project to read more.
+        </p>
+      </header>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter" data-filter="medical" aria-pressed="false">Medical AI</button>
+          <button type="button" class="filter" data-filter="llm" aria-pressed="false">LLMs &amp; evaluation</button>
+          <button type="button" class="filter" data-filter="interp" aria-pressed="false">Interpretability</button>
+          <button type="button" class="filter" data-filter="vision" aria-pressed="false">Vision &amp; imaging</button>
+          <button type="button" class="filter" data-filter="bio" aria-pressed="false">Biology</button>
+          <button type="button" class="filter" data-filter="ml" aria-pressed="false">ML methods</button>
+        </div>
+        <button type="button" class="expand-all" aria-pressed="false">Expand all</button>
+      </div>
+
+      <!-- ===================== Ongoing ===================== -->
+      <section class="section project-group">
+        <h2 class="section-title">Ongoing</h2>
+
+        <details class="project" id="ria" data-tags="interp vision llm">
+          <summary>
+            <img class="thumb" src="assets/img/projects/ria.svg" alt="" loading="lazy">
+            <div class="p-head">
+              <p class="p-meta">2026 · Independent research</p>
+              <h3>Where Vision–Language Models Stop Grounding Space</h3>
+              <p class="p-blurb">Relational Interaction Attribution: does a VLM read <em>on</em>, <em>behind</em> or <em>facing</em> from two objects together, or only prefer a word?</p>
+            </div>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="p-detail">
+            <figure>
+              <img src="assets/img/projects/ria-teaser.png" alt="Bar charts comparing Qwen2.5-VL and CLIP margins for 'a banana on a table' versus 'under' when the banana, the table or both are removed." loading="lazy">
+              <figcaption>Qwen2.5-VL prefers the true relation only when the banana and the table are both visible (synergy). CLIP prefers "on" in both photographs, and its preference survives removing the banana.</figcaption>
+            </figure>
+            <p>
+              Spatial prepositions relate a <em>figure</em> to a <em>ground</em>, so a saliency map, which gives one number per region,
+              cannot say whether a model actually read the relation. RIA measures the third-order interaction (the Harsanyi
+              dividend) between the two objects and the relation phrase, which is nonzero only when the model's use of the phrase
+              depends on both objects together. It is read through four checks: operator validity, sign agreement,
+              AND/OR/wrong patterns, and a word-bias test.
+            </p>
+            <ul class="results">
+              <li>CLIP and SigLIP use both objects, but not for the relation: their joint terms point the true and wrong way equally often.</li>
+              <li>Qwen2.5-VL-3B grounds lateral, vertical and frontal relations (74% true vs 16% wrong on What's Up), mostly through synergy, yet treats orientation and distance as words.</li>
+              <li>A first-order quantity, <em>relation reliance</em>, predicts compositional failures (CLIP AUROC .577 → .701); deletion faithfulness .63–.85 vs .08–.48 for gradient maps.</li>
+            </ul>
+            <p class="p-links"><a href="https://github.com/anshul-2010/RIA-Beyond-Saliency">Code</a></p>
+          </div>
+        </details>
+
+        <details class="project" id="evoguide" data-tags="bio llm">
+          <summary>
+            <img class="thumb" src="assets/img/projects/evoguide.svg" alt="" loading="lazy">
+            <div class="p-head">
+              <p class="p-meta">2026 · Independent research</p>
+              <h3>EvoGuide: Evolution-Aware Agentic Design for Antimicrobial Discovery</h3>
+              <p class="p-blurb">An agent that decides, step by step, whether it has enough evolutionary and biological evidence to propose a candidate.</p>
+            </div>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="p-detail">
+            <p>
+              EvoGuide is a scientific-state orchestrator linking an evolutionary-risk model (AMR-MoEGA), hybrid protein retrieval,
+              and a bounded candidate-refinement loop through an evidence-gap-driven action policy. Unlike a fixed pipeline, it
+              chooses at each step whether to run more evolutionary analysis, retrieve biological evidence, specify candidate
+              requirements or refine a candidate, and it can recognise when it lacks evidence to proceed.
+            </p>
+            <ul class="results">
+              <li>In a 12-genome pilot across 7 execution conditions, the full agent reached a mean best-candidate score of 0.659, against 0.587 for a naive baseline.</li>
+              <li>Three conditions with real evidence but no adaptive control were indistinguishable from doing nothing: the gain comes from the policy, not from access to evidence alone.</li>
+              <li>Built with explicit honesty rules: the LLM is constrained to a fixed property ontology, and bugs found upstream are documented rather than patched over.</li>
+            </ul>
+            <p class="p-links"><a href="https://github.com/anshul-2010/EvoGuide">Code</a></p>
+          </div>
+        </details>
+      </section>
+
+      <!-- ===================== Research ===================== -->
+      <section class="section project-group">
+        <h2 class="section-title">Research</h2>
+
+        <details class="project" id="judge" data-tags="llm medical interp">
+          <summary>
+            <img class="thumb" src="assets/img/projects/judge.svg" alt="" loading="lazy">
+            <div class="p-head">
+              <p class="p-meta">2025–26 · CeRAI, IIT Madras · <span class="badge">EMNLP 2026</span></p>
+              <h3>Judging LLM-as-a-Judge: Rubric Artifacts in Automated Evaluation</h3>
+              <p class="p-blurb">A probe that never sees the response can still predict the judge's verdict from the rubric alone.</p>
+            </div>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="p-detail">
+            <p>
+              LLM-as-a-judge pipelines assume verdicts come from reasoning over a response with respect to a rubric. A
+              <em>rubric-only probe</em>, a classifier that sees only the rubric text, tests that assumption. If rubrics merely
+              guided judgment, it would sit at chance.
+            </p>
+            <ul class="results">
+              <li>Balanced accuracy of 0.80–0.88 on HealthBench (PubMedBERT probe); the signal persists outside medicine on ResearchRubrics.</li>
+              <li>Reversing the response with the rubric fixed flips the judge as expected in only 37.7% of pairs.</li>
+              <li>Reversing a rubric criterion with the response fixed flips it in only 16.8% (Gemma) and 32.2% (LLaMA) of pairs.</li>
+            </ul>
+            <p class="p-context">With Sowmya S. Sundaram, Gokul S. Krishnan and Prof. Balaraman Ravindran.</p>
+            <p class="p-links">
+              <a href="https://github.com/anshul-2010/JudgingLLM-as-a-Judge">Code</a>
+              <a href="publications.html#judging-llm-as-a-judge" class="internal">Publication</a>
+            </p>
+          </div>
+        </details>
+
+        <details class="project" id="severity" data-tags="medical llm interp">
+          <summary>
+            <img class="thumb" src="assets/img/projects/severity.svg" alt="" loading="lazy">
+            <div class="p-head">
+              <p class="p-meta">2025–26 · M.Tech. thesis, CeRAI · <span class="badge">INAE finalist</span></p>
+              <h3>Severity Bias in Medical Language Models</h3>
+              <p class="p-blurb">Do medical LLMs respond with more caution as a patient's acuity rises, or treat every question the same way?</p>
+            </div>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="p-detail">
+            <p>
+              I introduced and studied <em>severity bias</em>, building a severity-aware evaluation framework on HealthBench
+              (high- vs lower-acuity cases) with semantic-correctness and rubric-based clinical-safety metrics, and MIMIC-IV
+              records as supplementary analysis.
+            </p>
+            <ul class="results">
+              <li>Models change their behaviour systematically with severity and ambiguity, and these effects stay hidden under aggregate accuracy.</li>
+              <li>Representation-geometry and perturbation analyses suggest severity is not stored as a single concept; it emerges from interactions between clinical context and severity cues.</li>
+              <li>Severity-aware inference strategies improved correctness and response quality with no retraining, for any model.</li>
+              <li>The rubric-probing analysis developed here became the EMNLP 2026 paper.</li>
+            </ul>
+            <p class="p-context">Advisor: Prof. Balaraman Ravindran. National finalist, INAE Innovative Students Project Award 2026.</p>
+          </div>
+        </details>
+
+        <details class="project" id="insight" data-tags="vision interp llm">
+          <summary>
+            <img class="thumb" src="assets/img/projects/insight.svg" alt="" loading="lazy">
+            <div class="p-head">
+              <p class="p-meta">2025 · Sole author · <span class="badge">arXiv</span></p>
+              <h3>INSIGHT: Explaining Why an Image Looks Generated</h3>
+              <p class="p-blurb">Detects AI-generated images, even at 16×16, and grounds each verdict in visible artifacts.</p>
+            </div>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="p-detail">
+            <p>
+              Most deepfake detectors are opaque and degrade sharply under downsampling and compression. INSIGHT combines
+              hierarchical super-resolution, Grad-CAM localisation and CLIP-guided semantic alignment, then prompts a
+              vision-language model with a structured ReAct + chain-of-thought protocol, and verifies its explanations with
+              G-Eval and an LLM judge.
+            </p>
+            <ul class="results">
+              <li>AUROC 95.9 (ProGAN), 91.9 (CASIA), 85.7 (DFDC) and 78.0 (CIFAKE).</li>
+              <li>Improves both detection robustness and explanation quality under extreme degradation, outperforming black-box VLM baselines.</li>
+            </ul>
+            <p class="p-links">
+              <a href="https://arxiv.org/abs/2511.22351">arXiv</a>
+              <a href="https://github.com/anshul-2010/INSIGHT">Code</a>
+              <a href="publications.html#insight" class="internal">Publication</a>
+            </p>
+          </div>
+        </details>
+
+        <details class="project" id="amr" data-tags="bio interp">
+          <summary>
+            <img class="thumb" src="assets/img/projects/amr.svg" alt="" loading="lazy">
+            <div class="p-head">
+              <p class="p-meta">2024–25 · Sole author · <span class="badge">arXiv</span></p>
+              <h3>AMR-MoEGA: Predicting Antimicrobial Resistance</h3>
+              <p class="p-blurb">A mixture of experts, embedded in a genetic algorithm, that predicts resistance in <em>E. coli</em> and points to the genes behind it.</p>
+            </div>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="p-detail">
+            <p>
+              SNP features are extracted from genomes (BWA, SAMtools, VCFtools) and a mixture-of-experts classifier predicts
+              resistance. The classifier then serves as the fitness function of a genetic algorithm that simulates resistance
+              evolution, with crossover modelled on horizontal gene transfer.
+            </p>
+            <ul class="results">
+              <li>Accuracy 0.934, macro-F1 0.91, MCC 0.87, AUC 0.95.</li>
+              <li>Built to explain, not just predict: SHAP and ESM embeddings point to known resistance genes such as <em>acrR</em>, <em>soxS</em> and <em>marA</em>.</li>
+            </ul>
+            <p class="p-links">
+              <a href="https://arxiv.org/abs/2511.12223">arXiv</a>
+              <a href="https://github.com/anshul-2010/AMR-MoEGA">Code</a>
+              <a href="publications.html#amr-moega" class="internal">Publication</a>
+            </p>
+          </div>
+        </details>
+
+        <details class="project" id="dp-adam" data-tags="ml">
+          <summary>
+            <img class="thumb" src="assets/img/projects/dpadam.svg" alt="" loading="lazy">
+            <div class="p-head">
+              <p class="p-meta">2024 · Dept. of Data Science &amp; AI, IIT Madras</p>
+              <h3>Correlated Noise for Differentially Private Adam</h3>
+              <p class="p-blurb">Extending correlated-noise mechanisms from SGD to adaptive optimisers for better privacy–utility trade-offs.</p>
+            </div>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="p-detail">
+            <p>
+              Correlated-noise mechanisms such as BLT reduce the cost of privacy in DP-SGD. This project extended them to the
+              Adam optimiser, where adaptive moment estimates interact with injected noise.
+            </p>
+            <ul class="results">
+              <li>12% lower gradient variance under the same privacy guarantee.</li>
+              <li>Up to 8% higher accuracy than the DP-Adam baseline under strict budgets (ε ≤ 2).</li>
+            </ul>
+            <p class="p-context">Guide: Dr. Krishna Pillutla.</p>
+          </div>
+        </details>
+
+        <details class="project" id="mri" data-tags="medical vision">
+          <summary>
+            <img class="thumb" src="assets/img/projects/mri.svg" alt="" loading="lazy">
+            <div class="p-head">
+              <p class="p-meta">2023–24 · Young Research Fellowship, IIT Madras</p>
+              <h3>Cross-Modality Brain MRI Segmentation</h3>
+              <p class="p-blurb">A model trained on contrast-enhanced T1 scans that segments tumours on T2 scans without new labels.</p>
+            </div>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="p-detail">
+            <p>
+              Unsupervised domain adaptation from ceT1 to T2 MRI for segmenting vestibular schwannoma and the cochlea. I engineered
+              intensity-mapping and correlation-aware augmentations, and causality-guided mechanisms to separate real anatomy from
+              spurious, modality-specific cues.
+            </p>
+            <ul class="results">
+              <li>Joint image- and feature-level adaptation with nnU-Net: Dice 0.63 (tumour) and 0.60 (cochlea).</li>
+              <li>One of 28 fellows selected from 250+ applicants.</li>
+            </ul>
+            <p class="p-context">Guide: Prof. Arun K. Thittai.</p>
+          </div>
+        </details>
+
+        <details class="project" id="ct" data-tags="medical vision">
+          <summary>
+            <img class="thumb" src="assets/img/projects/ct.svg" alt="" loading="lazy">
+            <div class="p-head">
+              <p class="p-meta">2023 · BioMedIA Lab, Indian Institute of Science</p>
+              <h3>Domain-Invariant Multi-Organ CT Segmentation</h3>
+              <p class="p-blurb">Organ segmentation that stays reliable across CT scanners and hospitals.</p>
+            </div>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="p-detail">
+            <p>
+              Test-time domain adaptation for abdominal multi-organ segmentation: 3D U-Nets with diverse augmentation, contrastive
+              alignment with transformer encoders, and adversarial image translation to learn scanner-invariant anatomical
+              features.
+            </p>
+            <ul class="results">
+              <li>Dice 0.54–0.80 across multi-organ benchmarks despite domain shift.</li>
+            </ul>
+            <p class="p-context">Guide: Dr. Vaanathi Sundaresan.</p>
+            <p class="p-links"><a href="https://github.com/anshul-2010/Research-Intern-IISc">Code</a></p>
+          </div>
+        </details>
+
+        <details class="project" id="dfba" data-tags="bio ml">
+          <summary>
+            <img class="thumb" src="assets/img/projects/dfba.svg" alt="" loading="lazy">
+            <div class="p-head">
+              <p class="p-meta">2024 · Computational Systems Biology Lab, IIT Madras</p>
+              <h3>Reinforcement Learning for Dynamic Flux Balance Analysis</h3>
+              <p class="p-blurb">Microbes as agents: learning how cells regulate genes and metabolism over time, not just in the moment.</p>
+            </div>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="p-detail">
+            <figure>
+              <img src="assets/img/projects/rl-dfba.png" alt="Diagram of an RL episode: a policy chooses between metabolic paths, FBA computes the outcome, and the reward feeds back to the policy." loading="lazy">
+              <figcaption>Each episode: a policy selects metabolic pathways from the environment state; flux balance analysis returns the reward.</figcaption>
+            </figure>
+            <p>
+              Existing dFBA approaches favour immediate metabolic optimisation. This project couples multi-agent reinforcement
+              learning (PPO) with dynamic flux balance analysis and Boolean gene-regulatory rules to capture longer-term
+              adaptation, and uses genetic algorithms to search for high-impact regulatory strategies.
+            </p>
+            <p class="p-context">Guide: Dr. Karthik Raman.</p>
+            <p class="p-links"><a href="https://github.com/anshul-2010/Computational-Systems-Biology">Code</a></p>
+          </div>
+        </details>
+
+        <details class="project" id="osf" data-tags="bio ml">
+          <summary>
+            <img class="thumb" src="assets/img/projects/osf.svg" alt="" loading="lazy">
+            <div class="p-head">
+              <p class="p-meta">2024 · Systems Biotechnology Lab, IIT Madras</p>
+              <h3>Single-Cell RNA-seq of Oral Submucous Fibrosis</h3>
+              <p class="p-blurb">Mapping cell populations in diseased tissue to find candidate biomarkers and therapeutic targets.</p>
+            </div>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="p-detail">
+            <figure>
+              <img src="assets/img/projects/osf-umap.jpg" alt="UMAP projection of single cells from oral submucous fibrosis tissue, coloured by annotated cell type." loading="lazy">
+              <figcaption>UMAP of annotated cell populations: epithelial, endothelial, keratinocyte, T-cell and dendritic-cell clusters.</figcaption>
+            </figure>
+            <p>
+              Quality control, clustering and cell-type annotation in Seurat, followed by differential expression between
+              populations, and a supervised model to classify genes into biomarker categories within specific cell types.
+            </p>
+            <p class="p-context">Guide: Dr. Meiyappan Lakshmanan.</p>
+            <p class="p-links"><a href="https://github.com/anshul-2010/OSF-scRNA-seq-Analysis">Code</a></p>
+          </div>
+        </details>
+
+        <details class="project" id="retinopathy" data-tags="medical vision">
+          <summary>
+            <img class="thumb" src="assets/img/projects/retina.svg" alt="" loading="lazy">
+            <div class="p-head">
+              <p class="p-meta">2022–23 · SiddhaAI (remote, USA)</p>
+              <h3>Multimodal Diabetic Retinopathy Screening</h3>
+              <p class="p-blurb">My first work on AI in medicine: combining retinal images with vital signs read from ICU monitors.</p>
+            </div>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="p-detail">
+            <p>
+              An end-to-end pipeline combining retinal imaging with physiological signals. Vital signs were extracted from
+              monitor images with YOLOv8 and PaddleOCR; semi-supervised SCAN made the most of limited clinical labels; the
+              application was served with FastAPI.
+            </p>
+            <ul class="results">
+              <li>Vital-sign detection mAP50 above 0.98.</li>
+            </ul>
+            <p class="p-links"><a href="https://github.com/anshul-2010/SiddhaAI-ML-Developer-Intern">Code</a></p>
+          </div>
+        </details>
+
+        <details class="project" id="uplift" data-tags="ml">
+          <summary>
+            <img class="thumb" src="assets/img/projects/uplift.svg" alt="" loading="lazy">
+            <div class="p-head">
+              <p class="p-meta">2025 · Wells Fargo, Consumer Model Development Center</p>
+              <h3>Causal Uplift Modelling for Customer Engagement</h3>
+              <p class="p-blurb">Measuring the true effect of a program, and who it helps most.</p>
+            </div>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="p-detail">
+            <p>
+              Applied causal inference to estimate the effect of a customer program, then heterogeneous treatment effects
+              (CATE) to identify which customers benefit most and design targeting policies.
+            </p>
+            <ul class="results">
+              <li>3–5% uplift in advisor bookings attributable to the program.</li>
+              <li>Targeting policies with up to 15% higher engagement and potential 2–3× efficiency gains.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="project" id="seeds" data-tags="bio vision">
+          <summary>
+            <img class="thumb" src="assets/img/projects/seeds.svg" alt="" loading="lazy">
+            <div class="p-head">
+              <p class="p-meta">2022–23 · Developmental Genetics Lab, IIT Madras</p>
+              <h3>Automated <em>Arabidopsis</em> Seed Phenotyping</h3>
+              <p class="p-blurb">Counting and classifying seeds under a microscope, automatically.</p>
+            </div>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="p-detail">
+            <p>
+              An imaging pipeline using OpenCV and watershed segmentation for high-throughput counting and phenotypic
+              classification of <em>Arabidopsis</em> seeds.
+            </p>
+            <ul class="results">
+              <li>94.5% classification accuracy.</li>
+            </ul>
+            <p class="p-context">Guide: Dr. R. Baskar.</p>
+          </div>
+        </details>
+      </section>
+
+      <!-- ===================== Competitions & builds ===================== -->
+      <section class="section project-group">
+        <h2 class="section-title">Competitions &amp; builds</h2>
+
+        <details class="project" id="adobe" data-tags="llm">
+          <summary>
+            <img class="thumb" src="assets/img/projects/adobe.svg" alt="" loading="lazy">
+            <div class="p-head">
+              <p class="p-meta">2023 · Inter-IIT Tech Meet 12.0 · <span class="badge">Bronze</span></p>
+              <h3>Content &amp; Behaviour Simulation (Adobe Research)</h3>
+              <p class="p-blurb">Predicting engagement for brand posts, and generating content tailored to target metrics.</p>
+            </div>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="p-detail">
+            <p>
+              Two tasks: predict the likes a post will receive from its content and metadata, and generate post text given the
+              brand, media and timing. We used a multi-stage XGBoost pipeline robust to shifts across brands and time, and a
+              KPI-aware retrieval-augmented generator built on Mistral-7B, LanguageBind embeddings and a vector database.
+            </p>
+            <p class="p-context">Representing IIT Madras.</p>
+            <p class="p-links"><a href="https://github.com/anshul-2010/Content-Behavior-Simulation-Challenge">Code &amp; report</a></p>
+          </div>
+        </details>
+
+        <details class="project" id="lunar" data-tags="vision">
+          <summary>
+            <img class="thumb" src="assets/img/projects/lunar.svg" alt="" loading="lazy">
+            <div class="p-head">
+              <p class="p-meta">2022–23 · Inter-IIT Tech Meet 11.0 · <span class="badge">Bronze</span></p>
+              <h3>Lunar Terrain Super-Resolution (ISRO Chandrayaan-2)</h3>
+              <p class="p-blurb">From 10 m to 30 cm: generative super-resolution toward an AI-built lunar atlas.</p>
+            </div>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="p-detail">
+            <p>
+              A generative super-resolution framework (SRUN + SORTN) that enhances 10 m Chandrayaan-2 TMC imagery to 30 cm resolution,
+              enabling a preliminary AI-based lunar atlas.
+            </p>
+            <ul class="results">
+              <li>PSNR 28.26 and SSIM 0.79 at 4× upscaling.</li>
+            </ul>
+            <p class="p-context">Representing IIT Madras.</p>
+          </div>
+        </details>
+
+        <details class="project" id="fashionly" data-tags="llm vision">
+          <summary>
+            <img class="thumb" src="assets/img/projects/fashionly.svg" alt="" loading="lazy">
+            <div class="p-head">
+              <p class="p-meta">2025 · GenAI hackathon</p>
+              <h3>Fashionly.AI</h3>
+              <p class="p-blurb">A multimodal fashion assistant: CLIP image understanding with an LLM stylist and a digital closet.</p>
+            </div>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="p-detail">
+            <p>
+              CLIP-ViT classifies and tags clothing; a Gemini-based stylist suggests outfits in conversation; a digital closet
+              supports tagging and seasonal filters; and similar products are recommended by cosine similarity over CLIP
+              embeddings. Built in 24 hours with a Flask backend.
+            </p>
+            <p class="p-links"><a href="https://github.com/anshul-2010/Fashionly.ai">Code</a></p>
+          </div>
+        </details>
+      </section>
+
+      <p class="empty-state" hidden>No projects match this filter.</p>
+
+      <footer class="footer">
+        <p>© <span id="year">2026</span> Anshul Bagaria · Chennai, India</p>
+        <p class="muted">Last updated November 2026</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
