@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><rect width="320" height="200" fill="#f3f1ea"/><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14424f"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c4553b"/></marker></defs>
+<rect x="26" y="74" width="78" height="78" rx="4" fill="#fff" stroke="#14424f" stroke-width="1.5"/>
+<path d="M44 128c-4-22 10-38 26-36s26 14 22 34c-2 8-44 10-48 2z" fill="#2b6575" opacity=".85"/><circle cx="58" cy="108" r="3.2" fill="#fff"/><circle cx="74" cy="106" r="3.2" fill="#fff"/><path d="M52 132v10M84 132v10" stroke="#14424f" stroke-width="3" stroke-linecap="round"/>
+<path d="M110 113h30" stroke="#14424f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="146" y="98" width="64" height="30" rx="15" fill="#fff" stroke="#14424f" stroke-width="1.5"/>
+<text x="178" y="118" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="16" fill="#14424f">kusnib</text>
+<path d="M216 113h28" stroke="#14424f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="250" y="96" width="50" height="34" rx="4" fill="#14424f"/>
+<text x="275" y="118" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="14" fill="#fff">bread</text>
+<path d="M66 70C96 18 230 18 270 88" fill="none" stroke="#c4553b" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#b)"/>
+<circle cx="168" cy="33" r="13" fill="#f3f1ea" stroke="#c4553b" stroke-width="1.5"/>
+<text x="168" y="39" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#c4553b">?</text>
+<text x="125" y="160" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="12" fill="#2b6575">hop 1</text>
+<text x="230" y="160" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="12" fill="#2b6575">hop 2</text>
+</svg>

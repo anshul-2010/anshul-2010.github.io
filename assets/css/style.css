@@ -445,6 +445,7 @@ a.monogram:hover { color: var(--paper); }
 
 /* ---------- Publications ---------- */
 
+.pubs-note { margin: -.5rem 0 1.5rem; font-size: 1rem; font-style: italic; color: var(--muted); }
 .pubs { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.75rem; }
 .pub {
   display: grid;
@@ -647,6 +648,7 @@ a.monogram:hover { color: var(--paper); }
   font-variant-numeric: lining-nums;
 }
 .pl-venue--hi { color: var(--accent); }
+.pl-status { display: block; margin-top: .15rem; font-weight: 400; letter-spacing: .02em; color: var(--muted); }
 .pl-title {
   font-size: 1.1rem;
   line-height: 1.35;
@@ -1035,6 +1037,7 @@ a.monogram:hover { color: var(--paper); }
   line-height: 1.5;
 }
 .badge--quiet { border-color: var(--rule); color: var(--muted); }
+.badge--review { border-style: dashed; border-color: var(--teal-soft); color: var(--teal-soft); }
 
 .p-meta {
   font-family: var(--sans);
@@ -1080,6 +1083,17 @@ a.monogram:hover { color: var(--paper); }
   background: var(--accent);
 }
 .modal-body .p-context { font-style: italic; color: var(--muted); font-size: 1rem; }
+.modal-body h4 {
+  font-family: var(--sans);
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--teal-soft);
+  margin: 1.6rem 0 .55rem;
+}
+.modal-body figure + h4 { margin-top: .25rem; }
+.results li strong { color: var(--ink); font-weight: 600; }
 .p-links { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.25rem 0 0 !important; }
 .p-links a {
   font-family: var(--sans);

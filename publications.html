@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Publications · Anshul Bagaria</title>
-  <meta name="description" content="Publications and preprints by Anshul Bagaria: LLM-as-a-judge evaluation, interpretable generative-image forensics, and antimicrobial resistance prediction.">
+  <meta name="description" content="Publications, preprints and papers under review by Anshul Bagaria: cross-modal reasoning and spatial grounding in vision-language models, LLM-as-a-judge evaluation, interpretable generative-image forensics, and antimicrobial resistance prediction.">
   <meta name="author" content="Anshul Bagaria">
 
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
@@ -62,9 +62,75 @@
         <h1 class="page-title">Papers &amp; preprints</h1>
         <p class="section-lede">
           On how far we can trust what models, and the models that evaluate them, tell us.
-          Code for every paper is public.
+          Code for every published paper is public.
         </p>
       </header>
+
+      <section class="section">
+        <h2 class="section-title">Under review</h2>
+        <p class="pubs-note">Submitted papers. Manuscripts are not shared while they are under double-blind review; each project page gives the full details.</p>
+        <ol class="pubs">
+          <li class="pub" id="two-hop">
+            <div class="pub-venue"><span class="venue">CVPR</span><span class="venue-year">Under review</span></div>
+            <div class="pub-body">
+              <h3 class="pub-title">A Word Apart, Worlds Away: The Cross-Modal Two-Hop Curse in Vision-Language Models</h3>
+              <p class="pub-authors"><span class="me">Anshul Bagaria</span></p>
+              <p class="pub-meta">Submitted to the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2027).</p>
+              <p class="pub-links">
+                <a href="projects.html#two-hop" class="internal">Project</a>
+              </p>
+              <details class="pub-more">
+                <summary>Summary</summary>
+                <p>
+                  A vision-language model fine-tuned to name a made-up creature from its pictures, and to recall that creature's
+                  facts from its name, learns both hops almost perfectly, yet cannot answer a question about a new picture that
+                  needs both: asked what the creature in the picture eats, it answers at the untaught level (0.19), while
+                  writing the name first recovers 0.98. On a controlled testbed of 30 synthetic creatures, across Qwen2.5-VL,
+                  SmolVLM2 and Gemma 3, we show that facts are stored in the direction they were taught, that a picture brings up
+                  its name only in the last layers, too late to be used, and that a name printed on the picture bridges the
+                  gap. The failure is not only visual: the same latent hop fails in text, in context. On real Caltech-101 photos,
+                  facts taught under an object's known word reach its photos silently, while the same facts under a new word do
+                  not (+0.55). Self-rehearsal on the model's own written chains and label distillation into the vision encoder
+                  narrow the gap, without making the name surface earlier.
+                </p>
+              </details>
+            </div>
+          </li>
+
+          <li class="pub" id="ria">
+            <div class="pub-venue"><span class="venue">AAAI-W</span><span class="venue-year">Under review</span></div>
+            <div class="pub-body">
+              <h3 class="pub-title">Left of, Behind, Facing Away: Where Vision–Language Models Stop Grounding Space</h3>
+              <p class="pub-authors"><span class="me">Anshul Bagaria</span></p>
+              <p class="pub-meta">Submitted to the AAAI 2027 GSR-VLM Workshop.</p>
+              <p class="pub-links">
+                <a href="https://github.com/anshul-2010/RIA-Beyond-Saliency">Code</a>
+                <a href="projects.html#ria" class="internal">Project</a>
+              </p>
+              <details class="pub-more">
+                <summary>Abstract</summary>
+                <p>
+                  A spatial relation is a two-place predicate: whether a banana is on a table can be read from neither the banana
+                  nor the table alone. Yet the tools that explain vision–language models (VLMs) assign evidence one region at a
+                  time, and so cannot tell a model that grounds a relation from one that merely recognizes its arguments. We
+                  introduce Relational Interaction Attribution (RIA), which isolates the evidence a model draws from the figure,
+                  the ground and the relation word jointly, their third-order interaction, measured with eight interventions on
+                  image and text, and reads it through three safeguards: removal operators validated per model, agreement across
+                  operators, and a decomposition into synergy and redundancy. A word-bias test then asks whether this joint
+                  evidence follows the scene or a favored word. Across 1,789 photographs and 21 relations, RIA draws a sharp
+                  geometric boundary. CLIP and SigLIP combine the two objects, but for every class of relation their joint
+                  evidence tracks the word. Qwen2.5-VL grounds lateral, vertical and frontal relations, largely through synergy
+                  (on What's Up, 74% of its joint evidence favors the true relation and 16% the opposite), yet treats orientation
+                  (facing away from) and distance (far from) as words, even where it answers correctly. It grounds what the layout
+                  of two boxes reveals, and not what requires an object's intrinsic front or a sense of scale. Finally, on 2,313
+                  hard negatives, RIA shows that grounding and correctness are distinct: errors are predicted by first-order
+                  reliance on the relation word, not by the third-order term, which instead describes how a relation is grounded.
+                </p>
+              </details>
+            </div>
+          </li>
+        </ol>
+      </section>
 
       <section class="section">
         <h2 class="section-title">2026</h2>

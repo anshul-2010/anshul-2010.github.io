@@ -144,8 +144,8 @@
           <article class="card card--feature" id="ria" data-tags="interp vision llm" data-lane="lang" data-start="2026.0" data-end="2026.85">
             <div class="card-media card-media--figure"><img src="assets/img/projects/ria-teaser.png" alt="" loading="lazy"></div>
             <div class="card-body">
-              <p class="p-meta">2026 · Independent research <span class="badge badge--quiet">Ongoing</span></p>
-              <h3><a class="card-link" href="#ria">Where Vision–Language Models Stop Grounding Space</a></h3>
+              <p class="p-meta">2026 · Independent research <span class="badge badge--review">Under review · AAAI 2027 GSR-VLM Workshop</span></p>
+              <h3><a class="card-link" href="#ria">Left of, Behind, Facing Away: Where Vision–Language Models Stop Grounding Space</a></h3>
               <p class="p-blurb">Does a VLM read <em>on</em>, <em>behind</em> or <em>facing</em> from two objects together, or only prefer a word? A third-order attribution answers.</p>
               <p class="card-foot"><span class="read">Read more</span></p>
             </div>
@@ -154,19 +154,126 @@
                 <img src="assets/img/projects/ria-teaser.png" alt="Bar charts comparing Qwen2.5-VL and CLIP margins for 'a banana on a table' versus 'under' when the banana, the table or both are removed." loading="lazy">
                 <figcaption>Qwen2.5-VL prefers the true relation only when the banana and the table are both visible (synergy). CLIP prefers "on" in both photographs, and its preference survives removing the banana.</figcaption>
               </figure>
+
+              <h4>The question</h4>
               <p>
-                Spatial prepositions relate a <em>figure</em> to a <em>ground</em>, so a saliency map, which gives one number per
-                region, cannot say whether a model actually read the relation. Relational Interaction Attribution (RIA) measures
-                the third-order interaction (the Harsanyi dividend) between the two objects and the relation phrase, which is
-                nonzero only when the model's use of the phrase depends on both objects together. It is read through four checks:
-                operator validity, sign agreement, AND/OR/wrong patterns, and a word-bias test.
+                A spatial relation is a two-place predicate: whether a banana is <em>on</em> a table can be read from neither the
+                banana nor the table alone. Yet the tools that explain vision–language models assign evidence one region at a time,
+                so they cannot tell a model that grounds a relation from one that merely recognises its two arguments. A Grad-CAM
+                map highlights the banana and the table whether or not the model read the relation between them.
+              </p>
+
+              <h4>The method: Relational Interaction Attribution</h4>
+              <p>
+                RIA takes the predicate's arity seriously. The players are the <em>figure</em> (the banana), the <em>ground</em>
+                (the table) and the relation phrase. The model is scored under all eight combinations of removing them, and the
+                signed sum, the third-order Harsanyi dividend, isolates the evidence the model draws from all three jointly. It
+                vanishes whenever the phrase's effect splits into separate contributions of the two objects, and on hard negatives
+                it equals the part of the model's preference for the true relation that needs both objects at once.
+              </p>
+              <p>An interaction term is only as trustworthy as the interventions behind it, so RIA reads it through four checks:</p>
+              <ul class="results">
+                <li><strong>Operator validity.</strong> A removal operator (patch drop, blur, mean fill) is used only if it actually moves the score; replacing Qwen's visual tokens after the encoder fails, because global attention has already copied the object elsewhere.</li>
+                <li><strong>Sign agreement.</strong> An image's evidence counts as directional only if every valid operator agrees on its sign.</li>
+                <li><strong>Synergy, redundancy or error.</strong> A negative term is not always a mistake: when either object alone gives the relation away, the term is negative although the model is right.</li>
+                <li><strong>Word-bias test.</strong> For opposite pairs (left/right, facing/facing away from), the term tracks the scene if P(true | r) + P(true | r̄) is near 2, and favours one word if it is near 1.</li>
+              </ul>
+
+              <h4>What it finds</h4>
+              <p>
+                Applied to CLIP, SigLIP and Qwen2.5-VL-3B on 1,789 photographs from What's Up and VSR, covering 21 relations in six
+                linguistic classes, RIA draws a sharp geometric boundary.
               </p>
               <ul class="results">
-                <li>CLIP and SigLIP use both objects, but not for the relation: their joint terms point the true and wrong way equally often.</li>
-                <li>Qwen2.5-VL-3B grounds lateral, vertical and frontal relations (74% true vs 16% wrong on What's Up), mostly through synergy, yet treats orientation and distance as words.</li>
-                <li>A first-order quantity, <em>relation reliance</em>, predicts compositional failures (CLIP AUROC .577 → .701); deletion faithfulness .63–.85 vs .08–.48 for gradient maps.</li>
+                <li><strong>Dual encoders combine the objects, but not for the relation.</strong> CLIP and SigLIP prefer the true relation on only 52–54% of photographs; their joint terms point the true and the wrong way equally often, and every opposite pair has a word-bias sum between 0.57 and 1.30.</li>
+                <li><strong>A generative VLM grounds what a 2D layout reveals.</strong> Qwen2.5-VL's joint evidence favours the true relation on 74% of What's Up photographs against 16% the opposite, mostly through synergy, for lateral, vertical and frontal relations and support.</li>
+                <li><strong>…but treats orientation and distance as words.</strong> For <em>facing away from</em> and <em>far from</em>, its word-bias sums fall to 1.07–1.23, inside the encoders' range, even though it is 76–100% accurate on three of the four distance relations. Relations that need an object's intrinsic front or a sense of scale are where grounding stops.</li>
+                <li><strong>Grounding is not correctness.</strong> On 2,313 hard negatives from SugarCrepe and ARO, failures are predicted by first-order <em>relation reliance</em> (CLIP AUROC .577 → .701), while the third-order term adds at most .004: it describes <em>how</em> a relation is grounded, a question accuracy cannot answer.</li>
               </ul>
-              <p class="p-links"><a href="https://github.com/anshul-2010/RIA-Beyond-Saliency">Code</a></p>
+
+              <h4>Validation</h4>
+              <ul class="results">
+                <li>Faithful under held-out deletion: partial Spearman .63–.85, against .08–.48 for Grad-CAM and Chefer relevance.</li>
+                <li>Passes model-randomisation and task-conditioning sanity checks, and is stable across operators and paraphrases.</li>
+                <li>Over 500 times cheaper than the closest interaction method (FIxLIP): about a second per image for the encoders on a T4 GPU.</li>
+              </ul>
+
+              <p class="p-context">Currently under review at the AAAI 2027 GSR-VLM Workshop. The paper is not public while it is under review.</p>
+              <p class="p-links">
+                <a href="https://github.com/anshul-2010/RIA-Beyond-Saliency">Code</a>
+                <a href="publications.html#ria" class="internal">Publication</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card card--feature" id="two-hop" data-tags="interp vision llm" data-lane="lang" data-start="2026.4" data-end="2026.9">
+            <div class="card-media"><img src="assets/img/projects/twohop.svg" alt="" loading="lazy"></div>
+            <div class="card-body">
+              <p class="p-meta">2026 · Independent research <span class="badge badge--review">Under review · CVPR 2027</span></p>
+              <h3><a class="card-link" href="#two-hop">A Word Apart, Worlds Away: The Cross-Modal Two-Hop Curse in Vision–Language Models</a></h3>
+              <p class="p-blurb">A VLM can name a creature from its picture, and recall that creature's facts from its name, yet cannot answer a question about the picture that needs both steps.</p>
+              <p class="card-foot"><span class="read">Read more</span></p>
+            </div>
+            <div class="card-detail" hidden>
+              <figure>
+                <img src="assets/img/projects/twohop-figure.svg" alt="Diagram: a held-out picture is named 'kusnib' (hop 1, accuracy about 1.00), and 'kusnib' leads to the text-taught fact 'eats bread' (hop 2, about 1.00). Asked directly what the creature in the picture eats, the model answers at 0.19, the untaught level; naming the creature first recovers 0.98." loading="lazy">
+                <figcaption>Each hop is learned almost perfectly. Composing them silently fails; writing the bridge word recovers it.</figcaption>
+              </figure>
+
+              <h4>The question</h4>
+              <p>
+                Language models trained that A→B and B→C often fail to answer A→C unless they write B out: the two-hop curse.
+                This project asks whether the same failure appears when the two hops live in different modalities. If a
+                vision–language model learns from pictures that a creature is called a <em>kusnib</em>, and learns from text that
+                every kusnib eats bread, can it look at a new picture of the creature and say what it eats, without being told
+                its name?
+              </p>
+
+              <h4>A controlled testbed</h4>
+              <p>
+                Thirty synthetic creatures (20 for testing, 10 as distractors), each defined by eight attributes: shape, colour,
+                pattern, material, size, legs, habitat and diet. Names are pronounceable pseudowords with low sound symbolism
+                (<em>kusnib</em>, <em>neetroob</em>, <em>leefralk</em>). Pictures are rendered from vector shapes, and in the
+                split regime four attributes are hidden by absence: a grey body for colour, grass in front of the legs, no reference
+                object for size, a studio backdrop for habitat and no food for diet. Those four are taught only in text, under the
+                name. An automatic audit of all 9,600 teaching items confirmed that no caption leaks a hidden value, and the untaught
+                model answers the silent question at chance.
+              </p>
+              <p>
+                Qwen2.5-VL-3B and 7B, SmolVLM2-2.2B and Gemma 3 4B are fine-tuned with LoRA under several regimes (pictures only,
+                name-first text, name-last text, and the split regime), and every probe is scored by likelihood over complete
+                answers, because letter-scored multiple choice turned out to hide stored knowledge. All intervals are 95% bootstraps
+                over concepts.
+              </p>
+
+              <h4>What it finds</h4>
+              <ul class="results">
+                <li><strong>The curse crosses modalities.</strong> Both hops are near ceiling from the first epoch, yet the silent question stays at 0.19, the untaught level, throughout training. Writing the name first recovers 0.98. Even probes whose two hops are both confident do no better (0.17).</li>
+                <li><strong>Facts are stored in the direction they were taught.</strong> Name-last text reverses which questions can be answered, in Qwen and in SmolVLM2, and wrong answers share attributes with the right one: a store is reached by matching properties.</li>
+                <li><strong>The name surfaces too late to be used.</strong> A picture brings up its taught name only from layer 33 of 36, and image tokens are still being read at layer 30. A creature's pictures and its nameless descriptions meet only near the output, though contrastive encoders such as SigLIP align them far better.</li>
+                <li><strong>A printed word works.</strong> Printing the name on the picture lets the silent question reach text-taught facts, even for a model that never saw a picture in training.</li>
+                <li><strong>It is not only visual.</strong> Given the same two hops in context as text, Qwen2.5 also fails the latent hop; putting each creature's facts next to its description helps (+0.30), and every extra hop compounds the failure.</li>
+              </ul>
+
+              <h4>Real photographs</h4>
+              <p>
+                On 24 Caltech-101 concepts in four domains, four facts (some contradicting the model's beliefs, some invented) are
+                taught either under the object's known word or under a new pseudoword. Under the known word the photo composes
+                silently (0.58–0.67); under the new word it does not (0.05–0.11), a paired gain of +0.55, consistent with a photo
+                producing a known word earlier (layer 29) than a taught one (33). Hypotheses were fixed before these runs, and the
+                paper reports which were confirmed and which were not.
+              </p>
+
+              <h4>What helps, and what does not</h4>
+              <ul class="results">
+                <li>Practising silent questions on distractors, filing the facts name-last, and a loss that binds a picture's states to its named version all leave the silent answer near chance (0.24–0.26).</li>
+                <li><strong>Self-rehearsal</strong>, training on the model's own written chains, lifts rehearsed facts from 0.23 to 0.98, but barely transfers to the same creature's other facts (+0.15) and not at all to other creatures.</li>
+                <li><strong>Label distillation</strong> into the vision encoder lifts the silent answer by +0.29 on distilled creatures, with both hops intact, without making the name surface any earlier.</li>
+                <li>Inserting a linear probe's guess of the name into the prompt reaches 0.82, as high as giving the true name.</li>
+              </ul>
+
+              <p class="p-context">Currently under review at CVPR 2027. The paper is not public while it is under review; code, data generators and per-probe outputs will be released.</p>
+              <p class="p-links"><a href="publications.html#two-hop" class="internal">Publication</a></p>
             </div>
           </article>
 
