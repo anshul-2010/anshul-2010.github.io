@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><rect width="320" height="200" fill="#f3f1ea"/><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14424f"/></marker></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><rect width="320" height="200" fill="#f3f0e8"/><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4752"/></marker></defs>
 <rect x="150" y="26" width="66" height="26" rx="3" fill="none" stroke="#b9b2a2" stroke-dasharray="4 3"/><path d="M156 46L210 32" stroke="#b9b2a2"/>
-<rect x="36" y="50" width="80" height="104" rx="4" fill="#fff" stroke="#14424f" stroke-width="1.5"/>
-<path d="M50 72h52M50 86h44M50 100h52M50 114h36M50 128h48" stroke="#2b6575" stroke-width="2" stroke-linecap="round" opacity=".55"/>
-<path d="M98 60l5 5 9-11" fill="none" stroke="#c4553b" stroke-width="2" stroke-linecap="round"/>
-<path d="M122 102h32" stroke="#14424f" stroke-width="1.5" marker-end="url(#a)"/>
-<circle cx="182" cy="102" r="22" fill="#fff" stroke="#14424f" stroke-width="1.5"/>
-<text x="182" y="109" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="20" fill="#14424f">p</text>
-<path d="M206 102h30" stroke="#14424f" stroke-width="1.5" marker-end="url(#a)"/>
-<rect x="244" y="84" width="40" height="36" rx="4" fill="#c4553b"/>
+<rect x="36" y="50" width="80" height="104" rx="4" fill="#fff" stroke="#1f4752" stroke-width="1.5"/>
+<path d="M50 72h52M50 86h44M50 100h52M50 114h36M50 128h48" stroke="#3f6f79" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+<path d="M98 60l5 5 9-11" fill="none" stroke="#a65437" stroke-width="2" stroke-linecap="round"/>
+<path d="M122 102h32" stroke="#1f4752" stroke-width="1.5" marker-end="url(#a)"/>
+<circle cx="182" cy="102" r="22" fill="#fff" stroke="#1f4752" stroke-width="1.5"/>
+<text x="182" y="109" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="20" fill="#1f4752">p</text>
+<path d="M206 102h30" stroke="#1f4752" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="244" y="84" width="40" height="36" rx="4" fill="#a65437"/>
 <text x="264" y="108" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="20" fill="#fff">y</text>
 </svg>

@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><rect width="320" height="200" fill="#f3f1ea"/><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14424f"/></marker></defs>
-<rect x="56" y="118" width="128" height="14" rx="2" fill="#14424f"/><path d="M68 132v34M172 132v34" stroke="#14424f" stroke-width="4"/>
-<path d="M98 108c6-14 34-18 46-8" fill="none" stroke="#c4553b" stroke-width="9" stroke-linecap="round"/>
-<g fill="none" stroke="#2b6575" stroke-width="1.5" stroke-dasharray="4 3"><rect x="88" y="86" width="64" height="30"/><rect x="50" y="112" width="140" height="58"/></g>
-<path d="M152 96L232 74M190 136L236 92" stroke="#14424f" stroke-width="1" opacity=".5"/>
-<circle cx="256" cy="80" r="26" fill="#fff" stroke="#14424f" stroke-width="1.5"/>
-<text x="256" y="86" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="18" fill="#14424f">on</text>
-<text x="256" y="140" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="16" fill="#c4553b">G&#8323;</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><rect width="320" height="200" fill="#f3f0e8"/><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4752"/></marker></defs>
+<rect x="56" y="118" width="128" height="14" rx="2" fill="#1f4752"/><path d="M68 132v34M172 132v34" stroke="#1f4752" stroke-width="4"/>
+<path d="M98 108c6-14 34-18 46-8" fill="none" stroke="#a65437" stroke-width="9" stroke-linecap="round"/>
+<g fill="none" stroke="#3f6f79" stroke-width="1.5" stroke-dasharray="4 3"><rect x="88" y="86" width="64" height="30"/><rect x="50" y="112" width="140" height="58"/></g>
+<path d="M152 96L232 74M190 136L236 92" stroke="#1f4752" stroke-width="1" opacity=".5"/>
+<circle cx="256" cy="80" r="26" fill="#fff" stroke="#1f4752" stroke-width="1.5"/>
+<text x="256" y="86" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="18" fill="#1f4752">on</text>
+<text x="256" y="140" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="16" fill="#a65437">G&#8323;</text>
 </svg>

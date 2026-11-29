@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><rect width="320" height="200" fill="#f3f1ea"/><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14424f"/></marker></defs>
-<circle cx="160" cy="100" r="62" fill="none" stroke="#14424f" opacity=".2" stroke-width="1.5"/>
-<path d="M118 55A62 62 0 0 1 200 52" fill="none" stroke="#14424f" stroke-width="1.5" marker-end="url(#a)"/>
-<path d="M214 66A62 62 0 0 1 214 134" fill="none" stroke="#14424f" stroke-width="1.5" marker-end="url(#a)"/>
-<path d="M200 148A62 62 0 0 1 120 148" fill="none" stroke="#14424f" stroke-width="1.5" marker-end="url(#a)"/>
-<path d="M104 134A62 62 0 0 1 104 66" fill="none" stroke="#14424f" stroke-width="1.5" marker-end="url(#a)"/>
-<g fill="#fff" stroke="#14424f" stroke-width="1.5"><circle cx="160" cy="38" r="12"/><circle cx="222" cy="100" r="12"/><circle cx="160" cy="162" r="12"/><circle cx="98" cy="100" r="12"/></g>
-<circle cx="222" cy="100" r="12" fill="#c4553b" stroke="#c4553b"/>
-<circle cx="160" cy="100" r="20" fill="#14424f"/>
-<path d="M150 100h20M160 90v20" stroke="#f3f1ea" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><rect width="320" height="200" fill="#f3f0e8"/><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4752"/></marker></defs>
+<circle cx="160" cy="100" r="62" fill="none" stroke="#1f4752" opacity=".2" stroke-width="1.5"/>
+<path d="M118 55A62 62 0 0 1 200 52" fill="none" stroke="#1f4752" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M214 66A62 62 0 0 1 214 134" fill="none" stroke="#1f4752" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M200 148A62 62 0 0 1 120 148" fill="none" stroke="#1f4752" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M104 134A62 62 0 0 1 104 66" fill="none" stroke="#1f4752" stroke-width="1.5" marker-end="url(#a)"/>
+<g fill="#fff" stroke="#1f4752" stroke-width="1.5"><circle cx="160" cy="38" r="12"/><circle cx="222" cy="100" r="12"/><circle cx="160" cy="162" r="12"/><circle cx="98" cy="100" r="12"/></g>
+<circle cx="222" cy="100" r="12" fill="#a65437" stroke="#a65437"/>
+<circle cx="160" cy="100" r="20" fill="#1f4752"/>
+<path d="M150 100h20M160 90v20" stroke="#f3f0e8" stroke-width="2"/>
 </svg>

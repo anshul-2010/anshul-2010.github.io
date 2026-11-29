@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><rect width="320" height="200" fill="#f3f1ea"/><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14424f"/></marker></defs>
-<g fill="none" stroke="#14424f"><ellipse cx="220" cy="104" rx="90" ry="70" opacity=".12"/><ellipse cx="220" cy="104" rx="66" ry="50" opacity=".18"/><ellipse cx="220" cy="104" rx="42" ry="32" opacity=".26"/><ellipse cx="220" cy="104" rx="20" ry="15" opacity=".36"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><rect width="320" height="200" fill="#f3f0e8"/><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4752"/></marker></defs>
+<g fill="none" stroke="#1f4752"><ellipse cx="220" cy="104" rx="90" ry="70" opacity=".12"/><ellipse cx="220" cy="104" rx="66" ry="50" opacity=".18"/><ellipse cx="220" cy="104" rx="42" ry="32" opacity=".26"/><ellipse cx="220" cy="104" rx="20" ry="15" opacity=".36"/></g>
 <path d="M40 40L62 66L52 78L82 82L76 104L104 96L112 122L134 104L150 126L170 108L178 124L196 106L206 116L220 104" fill="none" stroke="#b9b2a2" stroke-width="1.5" stroke-linejoin="round"/>
-<path d="M40 40C90 60 120 80 150 92S200 102 220 104" fill="none" stroke="#14424f" stroke-width="2.5"/>
-<circle cx="220" cy="104" r="5" fill="#c4553b"/><circle cx="40" cy="40" r="4" fill="#14424f"/>
+<path d="M40 40C90 60 120 80 150 92S200 102 220 104" fill="none" stroke="#1f4752" stroke-width="2.5"/>
+<circle cx="220" cy="104" r="5" fill="#a65437"/><circle cx="40" cy="40" r="4" fill="#1f4752"/>
 <text x="290" y="186" text-anchor="end" font-family="Georgia,serif" font-style="italic" font-size="14" fill="#6b767c">&#949; &#8804; 2</text>
 </svg>

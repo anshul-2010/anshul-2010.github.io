@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><rect width="320" height="200" fill="#f3f1ea"/><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14424f"/></marker></defs>
-<rect x="34" y="36" width="130" height="128" rx="8" fill="#fff" stroke="#14424f" stroke-width="1.2"/>
-<circle cx="54" cy="58" r="9" fill="#14424f" opacity=".8"/><path d="M70 54h50M70 64h30" stroke="#14424f" stroke-width="2" stroke-linecap="round" opacity=".4"/>
-<path d="M48 84h100M48 96h88M48 108h96" stroke="#14424f" stroke-width="2" stroke-linecap="round" opacity=".3"/>
-<rect x="48" y="118" width="100" height="32" rx="3" fill="#2b6575" opacity=".18"/>
-<path d="M190 165h100" stroke="#14424f" stroke-width="1.2"/>
-<g fill="#14424f"><rect x="196" y="126" width="16" height="39" opacity=".35"/><rect x="218" y="104" width="16" height="61" opacity=".5"/><rect x="240" y="114" width="16" height="51" opacity=".42"/><rect x="262" y="72" width="16" height="93" opacity=".75"/></g>
-<path d="M270 42c-6-8-18-2-12 7l12 11 12-11c6-9-6-15-12-7z" fill="#c4553b"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><rect width="320" height="200" fill="#f3f0e8"/><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4752"/></marker></defs>
+<rect x="34" y="36" width="130" height="128" rx="8" fill="#fff" stroke="#1f4752" stroke-width="1.2"/>
+<circle cx="54" cy="58" r="9" fill="#1f4752" opacity=".8"/><path d="M70 54h50M70 64h30" stroke="#1f4752" stroke-width="2" stroke-linecap="round" opacity=".4"/>
+<path d="M48 84h100M48 96h88M48 108h96" stroke="#1f4752" stroke-width="2" stroke-linecap="round" opacity=".3"/>
+<rect x="48" y="118" width="100" height="32" rx="3" fill="#3f6f79" opacity=".18"/>
+<path d="M190 165h100" stroke="#1f4752" stroke-width="1.2"/>
+<g fill="#1f4752"><rect x="196" y="126" width="16" height="39" opacity=".35"/><rect x="218" y="104" width="16" height="61" opacity=".5"/><rect x="240" y="114" width="16" height="51" opacity=".42"/><rect x="262" y="72" width="16" height="93" opacity=".75"/></g>
+<path d="M270 42c-6-8-18-2-12 7l12 11 12-11c6-9-6-15-12-7z" fill="#a65437"/>
 </svg>

@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><rect width="320" height="200" fill="#f3f1ea"/><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14424f"/></marker></defs>
-<path d="M40 165h250M40 165V30" stroke="#14424f" stroke-width="1.2"/>
-<path d="M44 150C100 132 160 96 286 52L286 102C180 122 110 140 44 152Z" fill="#c4553b" opacity=".14"/>
-<path d="M44 150C100 132 160 96 286 52" fill="none" stroke="#14424f" stroke-width="2.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200"><rect width="320" height="200" fill="#f3f0e8"/><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4752"/></marker></defs>
+<path d="M40 165h250M40 165V30" stroke="#1f4752" stroke-width="1.2"/>
+<path d="M44 150C100 132 160 96 286 52L286 102C180 122 110 140 44 152Z" fill="#a65437" opacity=".14"/>
+<path d="M44 150C100 132 160 96 286 52" fill="none" stroke="#1f4752" stroke-width="2.5"/>
 <path d="M44 152C110 140 180 122 286 102" fill="none" stroke="#b9b2a2" stroke-width="2.5" stroke-dasharray="6 4"/>
-<path d="M250 66v44" stroke="#c4553b" stroke-width="1.5"/><path d="M246 66h8M246 110h8" stroke="#c4553b" stroke-width="1.5"/>
-<text x="240" y="94" text-anchor="end" font-family="Georgia,serif" font-style="italic" font-size="14" fill="#c4553b">&#964;(x)</text>
+<path d="M250 66v44" stroke="#a65437" stroke-width="1.5"/><path d="M246 66h8M246 110h8" stroke="#a65437" stroke-width="1.5"/>
+<text x="240" y="94" text-anchor="end" font-family="Georgia,serif" font-style="italic" font-size="14" fill="#a65437">&#964;(x)</text>
 </svg>

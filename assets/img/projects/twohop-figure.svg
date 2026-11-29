@@ -1,30 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="Georgia,serif"><rect width="640" height="300" fill="#fff"/><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14424f"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c4553b"/></marker></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="Georgia,serif"><rect width="640" height="300" fill="#fff"/><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f4752"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a65437"/></marker></defs>
 <!-- picture -->
-<rect x="30" y="130" width="120" height="120" rx="5" fill="#f3f1ea" stroke="#14424f" stroke-width="1.5"/>
+<rect x="30" y="130" width="120" height="120" rx="5" fill="#f3f0e8" stroke="#1f4752" stroke-width="1.5"/>
 <path d="M58 214c-6-34 16-58 40-56s40 22 34 52c-3 12-68 16-74 4z" fill="#8c8c8c"/><circle cx="80" cy="186" r="5" fill="#fff"/><circle cx="104" cy="183" r="5" fill="#fff"/>
 <path d="M40 238h100" stroke="#5f8f4e" stroke-width="10" opacity=".6"/>
-<text x="90" y="272" text-anchor="middle" font-size="14" fill="#14424f">held-out picture</text>
+<text x="90" y="272" text-anchor="middle" font-size="14" fill="#1f4752">held-out picture</text>
 <!-- name -->
-<rect x="250" y="168" width="120" height="44" rx="22" fill="#fff" stroke="#14424f" stroke-width="1.5"/>
-<text x="310" y="196" text-anchor="middle" font-size="20" font-style="italic" fill="#14424f">kusnib</text>
+<rect x="250" y="168" width="120" height="44" rx="22" fill="#fff" stroke="#1f4752" stroke-width="1.5"/>
+<text x="310" y="196" text-anchor="middle" font-size="20" font-style="italic" fill="#1f4752">kusnib</text>
 <text x="310" y="232" text-anchor="middle" font-size="13" fill="#5b6770">the bridge: a made-up name</text>
 <!-- fact -->
-<rect x="470" y="164" width="140" height="52" rx="5" fill="#14424f"/>
+<rect x="470" y="164" width="140" height="52" rx="5" fill="#1f4752"/>
 <text x="540" y="196" text-anchor="middle" font-size="17" font-style="italic" fill="#fff">eats bread</text>
 <text x="540" y="236" text-anchor="middle" font-size="13" fill="#5b6770">taught only in text</text>
 <!-- hops -->
-<path d="M156 190h86" stroke="#14424f" stroke-width="2" marker-end="url(#a)"/>
-<text x="198" y="178" text-anchor="middle" font-size="14" fill="#14424f">hop 1</text>
-<text x="198" y="212" text-anchor="middle" font-size="15" font-weight="bold" fill="#14424f">≈ 1.00</text>
-<path d="M376 190h86" stroke="#14424f" stroke-width="2" marker-end="url(#a)"/>
-<text x="418" y="178" text-anchor="middle" font-size="14" fill="#14424f">hop 2</text>
-<text x="418" y="212" text-anchor="middle" font-size="15" font-weight="bold" fill="#14424f">≈ 1.00</text>
+<path d="M156 190h86" stroke="#1f4752" stroke-width="2" marker-end="url(#a)"/>
+<text x="198" y="178" text-anchor="middle" font-size="14" fill="#1f4752">hop 1</text>
+<text x="198" y="212" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4752">≈ 1.00</text>
+<path d="M376 190h86" stroke="#1f4752" stroke-width="2" marker-end="url(#a)"/>
+<text x="418" y="178" text-anchor="middle" font-size="14" fill="#1f4752">hop 2</text>
+<text x="418" y="212" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f4752">≈ 1.00</text>
 <!-- silent -->
-<path d="M100 124C150 30 470 30 532 156" fill="none" stroke="#c4553b" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#b)"/>
-<rect x="214" y="28" width="212" height="44" rx="4" fill="#fff" stroke="#c4553b" stroke-width="1.2"/>
-<text x="320" y="47" text-anchor="middle" font-size="14" fill="#c4553b">silent question: what does it eat?</text>
-<text x="320" y="65" text-anchor="middle" font-size="14" fill="#c4553b"><tspan font-weight="bold">0.19</tspan> · untaught model 0.22</text>
+<path d="M100 124C150 30 470 30 532 156" fill="none" stroke="#a65437" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#b)"/>
+<rect x="214" y="28" width="212" height="44" rx="4" fill="#fff" stroke="#a65437" stroke-width="1.2"/>
+<text x="320" y="47" text-anchor="middle" font-size="14" fill="#a65437">silent question: what does it eat?</text>
+<text x="320" y="65" text-anchor="middle" font-size="14" fill="#a65437"><tspan font-weight="bold">0.19</tspan> · untaught model 0.22</text>
 <!-- written chain -->
-<text x="310" y="138" text-anchor="middle" font-size="13.5" fill="#2b6575">name it first ("This is a kusnib …"): <tspan font-weight="bold">0.98</tspan></text>
+<text x="310" y="138" text-anchor="middle" font-size="13.5" fill="#3f6f79">name it first ("This is a kusnib …"): <tspan font-weight="bold">0.98</tspan></text>
 <text x="320" y="292" text-anchor="middle" font-size="12" fill="#8a8578">Qwen2.5-VL-3B, fine-tuned with LoRA; accuracy on held-out pictures, likelihood-scored</text>
 </svg>
