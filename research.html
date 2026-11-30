@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research · Anshul Bagaria</title>
+  <meta name="description" content="Research statement of Anshul Bagaria: what models actually learn, where vision and language meet, and whether the tools that evaluate AI can be trusted; and how the work is done.">
+  <meta name="author" content="Anshul Bagaria">
+  <meta name="theme-color" content="#faf8f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101517" media="(prefers-color-scheme: dark)">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script>
+    (function () {
+      var saved = localStorage.getItem("theme");
+      var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+</head>
+
+<body class="research-page numbered">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="layout">
+
+    <aside class="sidebar">
+      <div class="sidebar-inner">
+        <a class="monogram" href="index.html" aria-label="Home">AB</a>
+
+        <p class="name"><a href="index.html">Anshul Bagaria</a></p>
+        <p class="role">Post-Baccalaureate Research Associate<br>Centre for Responsible AI<br>IIT Madras</p>
+
+        <nav class="nav" aria-label="Site">
+          <a class="nav-page" href="index.html">Home</a>
+          <a class="nav-page current" href="research.html" aria-current="page">Research</a>
+          <div class="subnav" aria-label="Sections">
+            <a href="#questions">Three questions</a>
+            <a href="#method">How I work</a>
+            <a href="#why">Why medicine &amp; biology</a>
+            <a href="#next">Next</a>
+          </div>
+          <a class="nav-page" href="publications.html">Publications</a>
+          <a class="nav-page" href="projects.html">Projects</a>
+        </nav>
+
+        <ul class="links">
+          <li><a href="mailto:anshulr2010@gmail.com">Email</a></li>
+          <li><a href="Anshul_Bagaria_Academic_CV.pdf">CV <span class="muted">(PDF)</span></a></li>
+          <li><a href="https://github.com/anshul-2010">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/anshul-bagaria">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?hl=en&amp;user=0q-zUzUAAAAJ">Scholar</a></li>
+        </ul>
+
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
+          <span class="theme-toggle-light">Dark</span><span class="theme-toggle-dark">Light</span> mode
+        </button>
+      </div>
+    </aside>
+
+    <main id="main" class="content">
+
+      <header class="page-header">
+        <p class="eyebrow">Research statement</p>
+        <h1 class="page-title">Taking the single score apart</h1>
+        <p class="section-lede">
+          When a model gives an answer, what has it actually learned, what evidence supports it, and can the people it
+          affects trust it?
+        </p>
+      </header>
+
+      <div class="prose statement-intro">
+        <p class="dropcap">
+          A model can be accurate for the wrong reasons, explain itself with evidence it never used, and be graded by an
+          evaluator that is reading something other than the answer. Each of these failures hides inside a single score.
+          My work takes that score apart. I build settings in which a model's behaviour can be traced to what it represents,
+          and I ask three questions of it.
+        </p>
+      </div>
+
+      <!-- Questions -->
+      <section id="questions" class="section">
+        <h2 class="section-title">Three questions</h2>
+
+        <ol class="rqs">
+          <li class="rq" id="rq-1" data-lane="vision">
+            <p class="rq-num" aria-hidden="true">I</p>
+            <div>
+              <p class="rq-area">Representation learning &amp; interpretability</p>
+              <h3>What has the model actually learned?</h3>
+              <p>
+                Knowledge inside a network is rarely stored where we expect. In medical language models, clinical severity is
+                not a single concept but emerges from how context and cues interact. In vision–language models, a fact is stored
+                in the direction it was taught, and a picture brings up its name only in the last layers, too late to reason with.
+                In protein language models, a distant relative is recognised by comparing embeddings window against window, not
+                as a whole. I look for these structures with probes, logit lenses, activation patching and the geometry of
+                representations.
+              </p>
+              <p class="chips">
+                <a href="projects.html#two-hop">Cross-modal two-hop curse</a>
+                <a href="projects.html#severity">Severity bias</a>
+                <a href="projects.html#cognate">COGNATE</a>
+                <a href="projects.html#amr">AMR-MoEGA</a>
+              </p>
+            </div>
+          </li>
+
+          <li class="rq" id="rq-2" data-lane="lang">
+            <p class="rq-num" aria-hidden="true">II</p>
+            <div>
+              <p class="rq-area">Multimodal alignment</p>
+              <h3>Where do vision and language really meet?</h3>
+              <p>
+                A spatial relation such as <em>on</em> or <em>behind</em> belongs to no single object, yet our explanation tools
+                score one region at a time. I develop attributions that match the structure of the question, such as a
+                third-order interaction for two-place predicates, and use them to map where a model grounds language in the
+                scene and where it falls back on a preferred word.
+              </p>
+              <p class="chips">
+                <a href="projects.html#ria">Where VLMs stop grounding space</a>
+                <a href="projects.html#two-hop">Cross-modal two-hop curse</a>
+                <a href="projects.html#insight">INSIGHT</a>
+              </p>
+            </div>
+          </li>
+
+          <li class="rq" id="rq-3" data-lane="ml">
+            <p class="rq-num" aria-hidden="true">III</p>
+            <div>
+              <p class="rq-area">Evaluation &amp; reliability</p>
+              <h3>Can the evaluator itself be trusted?</h3>
+              <p>
+                Automated evaluation now decides which models we trust, including in medicine. A probe that never sees the
+                response can predict an LLM judge's verdict from the rubric alone, and failures that matter clinically disappear
+                inside aggregate accuracy. I study evaluators as models in their own right: what they read, where they disagree,
+                and what their internal representations reveal about their blind spots.
+              </p>
+              <p class="chips">
+                <a href="projects.html#judge">Judging LLM-as-a-Judge</a>
+                <a href="projects.html#severity">Hidden by accuracy</a>
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Method -->
+      <section id="method" class="section">
+        <h2 class="section-title">How I work</h2>
+        <ol class="tenets">
+          <li>
+            <strong>Control the setting before making the claim.</strong>
+            Synthetic creatures with audited captions, opposite-relation photo pairs, rubric-only probes, clan-disjoint
+            protein benchmarks: testbeds in which the untaught model is verifiably at chance and the test set cannot have been
+            seen, so that any effect has one explanation.
+          </li>
+          <li>
+            <strong>Intervene, don't correlate.</strong>
+            Remove an object, patch an activation, reverse a rubric criterion, print a word on the picture, edit the severity
+            of a conversation, and watch what the model does next.
+          </li>
+          <li>
+            <strong>Make every instrument earn its trust.</strong>
+            Removal operators validated per model, agreement across operators, randomisation and sanity checks, hypotheses fixed
+            before the runs, and every reported number generated from raw outputs by a script.
+          </li>
+          <li>
+            <strong>Report what does not work.</strong>
+            The term that did not predict errors, the remedies that left a failure in place, the simpler baseline that beat my
+            own pipeline, the result that did not replicate: these define the boundary of a claim as much as the result does.
+          </li>
+        </ol>
+      </section>
+
+      <!-- Why medicine & biology -->
+      <section id="why" class="section">
+        <h2 class="section-title">Why medicine &amp; biology</h2>
+        <div class="prose">
+          <p>
+            I trained as a biological engineer and entered without a computer-science background. I moved into computation
+            through electronics, computer vision and biomedical imaging, and then into machine learning, language models and
+            interpretability. The questions above are general, but medicine and biology are where I test them, for two reasons.
+          </p>
+          <p>
+            The first is stakes: a vague answer to a routine question is an inconvenience, while the same answer to an
+            emergency can delay life-saving care, so an average that blends the two can certify a model that fails the patients
+            who matter most. The second is ground truth: biology offers relevance that is not a matter of opinion, such as shared
+            evolutionary ancestry or known resistance genes, against which a model's internal account can be checked.
+          </p>
+        </div>
+        <p class="chips chips--wide">
+          <a href="projects.html#severity">Severity bias</a>
+          <a href="projects.html#cognate">COGNATE</a>
+          <a href="projects.html#amr">AMR-MoEGA</a>
+          <a href="projects.html#evoguide">EvoGuide</a>
+          <a href="projects.html#mri">Cross-modality MRI</a>
+        </p>
+      </section>
+
+      <!-- Next -->
+      <section id="next" class="section">
+        <h2 class="section-title">Next</h2>
+        <div class="prose next">
+          <p>
+            At CeRAI I am asking whether an evaluator's capabilities and blind spots can be read from its internal
+            representations rather than only its verdicts, and why judges disagree with one another or reverse their own
+            evaluations. At Aamrut I am studying, causally, how clinical vision–language models represent negation in
+            radiology reports. And I want to test whether models that bring in depth, pose or 3D structure actually use it to
+            ground the relations where today's models stop.
+          </p>
+        </div>
+        <p class="more"><a href="projects.html">See the projects behind these questions</a></p>
+      </section>
+
+      <footer class="footer">
+        <p>© <span id="year">2026</span> Anshul Bagaria · Chennai, India</p>
+        <p class="muted">Set in Newsreader &amp; IBM Plex Sans · Updated November 2026</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

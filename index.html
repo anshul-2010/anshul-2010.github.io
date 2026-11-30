@@ -50,13 +50,14 @@
           <a class="nav-page current" href="index.html" aria-current="page">Home</a>
           <div class="subnav" aria-label="Sections">
             <a href="#about">Overview</a>
-            <a href="#statement">Research statement</a>
+            <a href="#research">Research</a>
             <a href="#now">Now</a>
             <a href="#publications">Publications</a>
             <a href="#news">News</a>
             <a href="#path">Path</a>
             <a href="#more">Teaching &amp; honors</a>
           </div>
+          <a class="nav-page" href="research.html">Research</a>
           <a class="nav-page" href="publications.html">Publications</a>
           <a class="nav-page" href="projects.html">Projects</a>
         </nav>
@@ -108,119 +109,46 @@
         </dl>
 
         <p class="actions">
-          <a class="btn btn--solid" href="#statement">Read the research statement</a>
+          <a class="btn btn--solid" href="research.html">Read the research statement</a>
           <a class="btn" href="projects.html">Projects</a>
           <a class="btn" href="Anshul_Bagaria_Academic_CV.pdf">CV</a>
         </p>
       </section>
 
-      <!-- Research statement -->
-      <section id="statement" class="section statement">
-        <h2 class="section-title">Research statement</h2>
+      <!-- Research (the full statement lives on research.html) -->
+      <section id="research" class="section">
+        <h2 class="section-title">Research</h2>
 
-        <div class="prose">
-          <p class="dropcap">
-            A model can be accurate for the wrong reasons, explain itself with evidence it never used, and be graded by an
-            evaluator that is reading something other than the answer. Each of these failures hides inside a single score.
-            My work takes that score apart. I build settings in which a model's behaviour can be traced to what it represents,
-            and I ask three questions of it.
-          </p>
-        </div>
+        <p class="research-lede">
+          A model can be accurate for the wrong reasons, explain itself with evidence it never used, and be graded by an
+          evaluator that reads something other than the answer. My work takes that single score apart, around three questions.
+        </p>
 
-        <ol class="rqs">
-          <li class="rq" id="rq-1" data-lane="vision">
-            <p class="rq-num" aria-hidden="true">I</p>
-            <div>
-              <p class="rq-area">Representation learning &amp; interpretability</p>
-              <h3>What has the model actually learned?</h3>
-              <p>
-                Knowledge inside a network is rarely stored where we expect. In medical language models, clinical severity is
-                not a single concept but emerges from how context and cues interact. In vision–language models, a fact is stored
-                in the direction it was taught, and a picture brings up its name only in the last layers, too late to reason with.
-                In protein language models, a distant relative is recognised by comparing embeddings window against window, not
-                as a whole. I look for these structures with probes, logit lenses, activation patching and the geometry of
-                representations.
-              </p>
-              <p class="chips">
-                <a href="projects.html#two-hop">Cross-modal two-hop curse</a>
-                <a href="projects.html#severity">Severity bias</a>
-                <a href="projects.html#cognate">COGNATE</a>
-                <a href="projects.html#amr">AMR-MoEGA</a>
-              </p>
-            </div>
+        <ol class="rq-mini">
+          <li data-lane="vision">
+            <a href="research.html#rq-1">
+              <span class="rq-mini-num">I</span>
+              <span class="rq-mini-q">What has the model actually learned?</span>
+              <span class="rq-mini-area">Representation learning &amp; interpretability</span>
+            </a>
           </li>
-
-          <li class="rq" id="rq-2" data-lane="lang">
-            <p class="rq-num" aria-hidden="true">II</p>
-            <div>
-              <p class="rq-area">Multimodal alignment</p>
-              <h3>Where do vision and language really meet?</h3>
-              <p>
-                A spatial relation such as <em>on</em> or <em>behind</em> belongs to no single object, yet our explanation tools
-                score one region at a time. I develop attributions that match the structure of the question, such as a
-                third-order interaction for two-place predicates, and use them to map where a model grounds language in the
-                scene and where it falls back on a preferred word.
-              </p>
-              <p class="chips">
-                <a href="projects.html#ria">Where VLMs stop grounding space</a>
-                <a href="projects.html#insight">INSIGHT</a>
-              </p>
-            </div>
+          <li data-lane="lang">
+            <a href="research.html#rq-2">
+              <span class="rq-mini-num">II</span>
+              <span class="rq-mini-q">Where do vision and language really meet?</span>
+              <span class="rq-mini-area">Multimodal alignment</span>
+            </a>
           </li>
-
-          <li class="rq" id="rq-3" data-lane="ml">
-            <p class="rq-num" aria-hidden="true">III</p>
-            <div>
-              <p class="rq-area">Evaluation &amp; reliability</p>
-              <h3>Can the evaluator itself be trusted?</h3>
-              <p>
-                Automated evaluation now decides which models we trust, including in medicine. A probe that never sees the
-                response can predict an LLM judge's verdict from the rubric alone, and failures that matter clinically disappear
-                inside aggregate accuracy. I study evaluators as models in their own right: what they read, where they disagree,
-                and what their internal representations reveal about their blind spots.
-              </p>
-              <p class="chips">
-                <a href="projects.html#judge">Judging LLM-as-a-Judge</a>
-                <a href="projects.html#severity">Hidden by accuracy</a>
-              </p>
-            </div>
+          <li data-lane="ml">
+            <a href="research.html#rq-3">
+              <span class="rq-mini-num">III</span>
+              <span class="rq-mini-q">Can the evaluator itself be trusted?</span>
+              <span class="rq-mini-area">Evaluation &amp; reliability</span>
+            </a>
           </li>
         </ol>
 
-        <h3 class="subhead">How I work</h3>
-        <ol class="tenets">
-          <li>
-            <strong>Control the setting before making the claim.</strong>
-            Synthetic creatures with audited captions, opposite-relation photo pairs, rubric-only probes: testbeds in which the
-            untaught model is verifiably at chance, so that any effect has one explanation.
-          </li>
-          <li>
-            <strong>Intervene, don't correlate.</strong>
-            Remove an object, patch an activation, reverse a rubric criterion, print a word on the picture, and watch what the
-            model does next.
-          </li>
-          <li>
-            <strong>Make every instrument earn its trust.</strong>
-            Removal operators validated per model, agreement across operators, randomisation and sanity checks, hypotheses fixed
-            before the runs, and every reported number generated from raw outputs by a script.
-          </li>
-          <li>
-            <strong>Report what does not work.</strong>
-            The term that did not predict errors, the remedies that left a failure in place, the simpler baseline that beat my
-            own pipeline, the result that did not replicate:
-            these define the boundary of a claim as much as the result does.
-          </li>
-        </ol>
-
-        <h3 class="subhead">Next</h3>
-        <div class="prose next">
-          <p>
-            At CeRAI I am asking whether an evaluator's capabilities and blind spots can be read from its internal
-            representations rather than only its verdicts, and why judges disagree with one another or reverse their own
-            evaluations. Alongside, I am building interpretable multimodal models of patient data. And I want to test whether models
-            that bring in depth, pose or 3D structure actually use it to ground the relations where today's models stop.
-          </p>
-        </div>
+        <p class="more"><a href="research.html">The full research statement: questions, method and what comes next</a></p>
       </section>
 
       <!-- Now -->
@@ -239,7 +167,7 @@
                 disagree or reverse their own verdicts: work close to mechanistic interpretability, aimed at making automated
                 evaluation, including of medical AI, more trustworthy.
               </p>
-              <p class="role-thread">Connects to <a href="#rq-3">III</a> · <a href="#rq-1">I</a></p>
+              <p class="role-thread">Connects to <a href="research.html#rq-3">III</a> · <a href="research.html#rq-1">I</a></p>
             </div>
           </li>
 
@@ -261,7 +189,7 @@
                 test whether negation is a linear flip or a gate, and conditional treatment effects show where it matters by
                 cue, entity and position.
               </p>
-              <p class="role-thread">Connects to <a href="#rq-1">I</a> · <a href="#rq-2">II</a></p>
+              <p class="role-thread">Connects to <a href="research.html#rq-1">I</a> · <a href="research.html#rq-2">II</a></p>
             </div>
           </li>
 
@@ -281,7 +209,7 @@
                 It runs under strict honesty rules: a machine-proposed link never counts as compliance, and the system may
                 never say "compliant", only "no gap found within the modelled scope".
               </p>
-              <p class="role-thread">Connects to <a href="#rq-3">III</a></p>
+              <p class="role-thread">Connects to <a href="research.html#rq-3">III</a></p>
             </div>
           </li>
         </ol>
