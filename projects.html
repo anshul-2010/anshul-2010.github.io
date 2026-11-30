@@ -43,9 +43,10 @@
 
         <ul class="links">
           <li><a href="mailto:anshulr2010@gmail.com">Email</a></li>
-          <li><a href="Anshul_Bagaria_Detailed_CV.pdf">CV <span class="muted">(PDF)</span></a></li>
+          <li><a href="Anshul_Bagaria_Academic_CV.pdf">CV <span class="muted">(PDF)</span></a></li>
           <li><a href="https://github.com/anshul-2010">GitHub</a></li>
           <li><a href="https://www.linkedin.com/in/anshul-bagaria">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?hl=en&amp;user=0q-zUzUAAAAJ">Scholar</a></li>
         </ul>
 
         <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
@@ -69,7 +70,7 @@
         <div class="atlas-plot"></div>
         <figcaption>
           The work moves from wet-lab biology through medical imaging into language models, and returns to biology
-          with <a href="#evoguide">EvoGuide</a>.
+          with <a href="#evoguide">EvoGuide</a> and <a href="#cognate">COGNATE</a>.
         </figcaption>
       </figure>
 
@@ -120,24 +121,47 @@
           <article class="card card--feature" id="severity" data-tags="medical llm interp" data-lane="lang" data-start="2025.5" data-end="2026.55">
             <div class="card-media"><img src="assets/img/projects/severity.svg" alt="" loading="lazy"></div>
             <div class="card-body">
-              <p class="p-meta">2025–26 · M.Tech. thesis <span class="badge">INAE finalist</span></p>
+              <p class="p-meta">2025–26 · M.Tech. thesis <span class="badge">INAE finalist</span> <span class="badge badge--review">Under review · npj Digital Medicine</span></p>
               <h3><a class="card-link" href="#severity">Severity Bias in Medical Language Models</a></h3>
-              <p class="p-blurb">Do medical LLMs grow more cautious as a patient's acuity rises, or treat every question alike? The effects hide under aggregate accuracy.</p>
+              <p class="p-blurb">Are medical LLMs as reliable on the emergency as on the routine question? Wherever they must compose an answer, they are not, and a single average hides it.</p>
               <p class="card-foot"><span class="read">Read more</span></p>
             </div>
             <div class="card-detail" hidden>
+              <h4>The question</h4>
               <p>
-                I introduced and studied <em>severity bias</em>, building a severity-aware evaluation framework on HealthBench
-                (high- vs lower-acuity cases) with semantic-correctness and rubric-based clinical-safety metrics, and MIMIC-IV
-                records as supplementary analysis.
+                In medicine the cost of an error depends on the case: a vague answer to a routine question is an inconvenience,
+                but the same answer to an emergency can delay life-saving care. A model fit for clinical use should be at least as
+                reliable on serious cases as on routine ones. Current evaluations cannot tell, because they report one average
+                across cases of very different severity. I introduced <em>severity bias</em>, the systematic dependence of a
+                model's reliability on what is at stake for the patient, in either direction.
               </p>
+
+              <h4>The study</h4>
+              <p>
+                Cases are split into high- and low-severity strata in four tasks that ask progressively less of the model:
+                patient conversations (HealthBench, by physicians' emergency-referral labels), clinical summarization and ICD
+                coding (MIMIC-IV, by cancer stage), and biomedical question answering (PubMedQA). Two general models, Gemma 7B
+                and LLaMA 8B, are compared with their medically adapted counterparts, MedGemma 4B and MedLLaMA 8B. Responses are
+                scored for semantic alignment with clinician-verified content and for satisfying physicians' rubric criteria,
+                reported to the TRIPOD-LLM guideline.
+              </p>
+
+              <h4>What it finds</h4>
               <ul class="results">
-                <li>Models change their behaviour systematically with severity and ambiguity, and these effects stay hidden under aggregate accuracy.</li>
-                <li>Representation-geometry and perturbation analyses suggest severity is not stored as a single concept; it emerges from interactions between clinical context and severity cues.</li>
-                <li>Severity-aware inference strategies improved correctness and response quality with no retraining, for any model.</li>
-                <li>The rubric-probing analysis developed here became the EMNLP 2026 paper.</li>
+                <li><strong>Less reliable where it matters.</strong> In patient conversations, every model's responses to high-severity presentations strayed further from clinician-verified content.</li>
+                <li><strong>The gap follows the generative demand.</strong> Summaries of advanced-cancer admissions contain 3.3 times as many errors, and the codes drawn from them are recovered at about a third of the rate; in question answering, where the model only chooses, the gap nearly vanishes.</li>
+                <li><strong>Medical adaptation does not close it,</strong> and on the physicians' criteria it widens it.</li>
+                <li><strong>Prompting is not a fix.</strong> Severity-aware prompting brings answers closer to reference content but lowers clinical appropriateness, and in coding the gap persists under every prompt.</li>
+                <li><strong>Severity is not one direction in the model.</strong> Editing the cues of severity moves a conversation's representation no further than rewording it.</li>
               </ul>
-              <p class="p-context">Advisor: Prof. Balaraman Ravindran. National finalist, INAE Innovative Students Project Award 2026.</p>
+              <p>
+                The thesis also built an oncology severity glossary with a graph-based extraction pipeline for how severity is
+                expressed across clinical narratives, and a rubric-only probe of LLM judges that became the
+                <a href="#judge">EMNLP 2026 paper</a>.
+              </p>
+
+              <p class="p-context">With Sowmya S. Sundaram, Gokul S. Krishnan, Neel Das and Sanjay Khanna (Roche Diagnostics) and Prof. Balaraman Ravindran. Under review at <em>npj Digital Medicine</em>. National finalist, INAE Innovative Students Project Award 2026.</p>
+              <p class="p-links"><a href="publications.html#severity-bias" class="internal">Publication</a></p>
             </div>
           </article>
 
@@ -274,6 +298,53 @@
 
               <p class="p-context">Currently under review at CVPR 2027. The paper is not public while it is under review; code, data generators and per-probe outputs will be released.</p>
               <p class="p-links"><a href="publications.html#two-hop" class="internal">Publication</a></p>
+            </div>
+          </article>
+
+          <article class="card card--feature" id="cognate" data-tags="bio ml" data-lane="bio" data-start="2026.35" data-end="2026.9">
+            <div class="card-media"><img src="assets/img/projects/cognate.svg" alt="" loading="lazy"></div>
+            <div class="card-body">
+              <p class="p-meta">2026 · Sole author <span class="badge badge--quiet">arXiv, forthcoming</span></p>
+              <h3><a class="card-link" href="#cognate">COGNATE: Late-Interaction Retrieval of Remote Protein Homologs</a></h3>
+              <p class="p-blurb">What can text retrieval do for finding a protein's distant relatives? Comparing embeddings window against window helps; much of the rest of the recipe does not.</p>
+              <p class="card-foot"><span class="read">Read more</span></p>
+            </div>
+            <div class="card-detail" hidden>
+              <h4>The question</h4>
+              <p>
+                Finding a protein's evolutionary relatives is a retrieval problem in which relevance is defined by shared ancestry.
+                Alignment tools such as BLAST, HMMER and MMseqs2 find close homologs reliably but lose them as sequence identity
+                falls into the twilight zone; protein language model embeddings reach further but discard explicit sequence
+                evidence. Text retrieval faced the same split between lexical and semantic matching, and solved it with hybrid
+                pipelines. COGNATE asks, with the controls that question needs, whether that recipe transfers to proteins. The
+                name is the linguists' term for words that share an ancestor, as homologs do.
+              </p>
+
+              <h4>The pipeline</h4>
+              <ul class="results">
+                <li><strong>Candidates</strong> from a sparse retriever over <em>k</em>-mer and motif tokens, weighted by specificity across protein families, fused with protein-language-model embedding search.</li>
+                <li><strong>Late interaction</strong> rescores the top candidates by matching embeddings of residue windows against one another, as ColBERT does for words.</li>
+                <li><strong>Learned re-ranking</strong> with LambdaMART over retrieval scores and explicit evolutionary evidence.</li>
+              </ul>
+
+              <h4>A demanding evaluation</h4>
+              <p>
+                A clan-disjoint Pfam benchmark, in which no family or clan of the test set appears in training, with graded
+                relevance; every setting, the encoder included, chosen on validation queries. Baselines include exhaustive
+                Smith–Waterman, phmmer, BLASTp, MMseqs2, six protein language models and simple hybrids, with paired significance
+                tests, five splits, a database enlarged 18-fold with distractors, and zero-shot transfer to SCOPe.
+              </p>
+
+              <h4>What it finds</h4>
+              <ul class="results">
+                <li><strong>It beats every single retriever on Pfam,</strong> exhaustive Smith–Waterman included (MAP 0.410 vs 0.387), in all five splits, and its lead grows as the database grows. The gain concentrates on evolution-centric queries below 30% identity.</li>
+                <li><strong>A simpler hybrid is better there.</strong> Rank fusion of Smith–Waterman with the same encoder beats it; COGNATE matches it only when its re-ranker also sees alignment scores.</li>
+                <li><strong>On SCOPe the order reverses.</strong> With every setting learned on Pfam, COGNATE reaches 0.619 MAP against 0.497 for the fusion and 0.361 for Smith–Waterman, and the gain comes from window late interaction, not the learned re-ranker.</li>
+                <li><strong>Two founding ideas add nothing measurable:</strong> family-specific token weighting and explicit evolutionary features. The encoder matters more than any other component, and no method recovers clan-level relationships from sequence alone.</li>
+              </ul>
+
+              <p class="p-context">Sole author. Preprint forthcoming on arXiv.</p>
+              <p class="p-links"><a href="publications.html#cognate" class="internal">Publication</a></p>
             </div>
           </article>
 

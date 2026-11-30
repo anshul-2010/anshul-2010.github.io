@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Publications · Anshul Bagaria</title>
-  <meta name="description" content="Publications, preprints and papers under review by Anshul Bagaria: cross-modal reasoning and spatial grounding in vision-language models, LLM-as-a-judge evaluation, interpretable generative-image forensics, and antimicrobial resistance prediction.">
+  <meta name="description" content="Publications, preprints and papers under review by Anshul Bagaria: severity bias in medical LLMs, remote protein homology retrieval, cross-modal reasoning and spatial grounding in vision-language models, LLM-as-a-judge evaluation, interpretable generative-image forensics, and antimicrobial resistance prediction.">
   <meta name="author" content="Anshul Bagaria">
 
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
@@ -43,10 +43,10 @@
 
         <ul class="links">
           <li><a href="mailto:anshulr2010@gmail.com">Email</a></li>
-          <li><a href="Anshul_Bagaria_Detailed_CV.pdf">CV <span class="muted">(PDF)</span></a></li>
+          <li><a href="Anshul_Bagaria_Academic_CV.pdf">CV <span class="muted">(PDF)</span></a></li>
           <li><a href="https://github.com/anshul-2010">GitHub</a></li>
           <li><a href="https://www.linkedin.com/in/anshul-bagaria">LinkedIn</a></li>
-          <!-- <li><a href="https://scholar.google.com/citations?user=XXXX">Google Scholar</a></li> -->
+          <li><a href="https://scholar.google.com/citations?hl=en&amp;user=0q-zUzUAAAAJ">Scholar</a></li>
         </ul>
 
         <button class="theme-toggle" type="button" aria-label="Toggle dark mode">
@@ -68,8 +68,35 @@
 
       <section class="section">
         <h2 class="section-title">Under review</h2>
-        <p class="pubs-note">Submitted papers. Manuscripts are not shared while they are under double-blind review; each project page gives the full details.</p>
+        <p class="pubs-note">Submitted papers. Manuscripts are not shared while they are under review; each project page gives the full details.</p>
         <ol class="pubs">
+          <li class="pub" id="severity-bias">
+            <div class="pub-venue"><span class="venue">npj DM</span><span class="venue-year">Under review</span></div>
+            <div class="pub-body">
+              <h3 class="pub-title">Severity Bias in Medical Large Language Models: Multi-task Evaluation from Patient Conversations to Clinical Coding</h3>
+              <p class="pub-authors"><span class="me">Anshul Bagaria</span>, Sowmya S. Sundaram, Gokul S. Krishnan, Neel Das, Sanjay Khanna, Balaraman Ravindran</p>
+              <p class="pub-meta">Submitted to <em>npj Digital Medicine</em>. A collaboration with Roche Diagnostics; the journal paper of my M.Tech. thesis.</p>
+              <p class="pub-links">
+                <a href="projects.html#severity" class="internal">Project</a>
+              </p>
+              <details class="pub-more">
+                <summary>Summary</summary>
+                <p>
+                  In medicine the cost of an error depends on the case, yet evaluations of medical language models report one
+                  average across cases of very different severity. We separate cases by clinical severity and evaluate four
+                  general and medically adapted models (4–8B parameters) on four tasks that ask progressively less of the model:
+                  patient conversations (HealthBench), clinical summarization and ICD coding (MIMIC-IV), and biomedical question
+                  answering (PubMedQA). Wherever models compose their own response, they are less reliable on high-severity
+                  cases, a pattern we call severity bias. Summaries of advanced-cancer admissions contain 3.3 times as many errors,
+                  and the codes drawn from them are recovered at about a third of the rate; the gap nearly vanishes when the model
+                  only has to choose an answer. Medical adaptation does not close it, and severity-aware prompting brings answers
+                  closer to clinicians' reference content without closing the gap. We argue for reporting performance by
+                  severity alongside the average.
+                </p>
+              </details>
+            </div>
+          </li>
+
           <li class="pub" id="two-hop">
             <div class="pub-venue"><span class="venue">CVPR</span><span class="venue-year">Under review</span></div>
             <div class="pub-body">
@@ -170,6 +197,33 @@
                in Natural Language Processing},
   year      = {2026}
 }</pre></div>
+              </details>
+            </div>
+          </li>
+
+          <li class="pub" id="cognate">
+            <div class="pub-venue"><span class="venue">arXiv</span><span class="venue-year">Forthcoming</span></div>
+            <div class="pub-body">
+              <h3 class="pub-title">COGNATE: Late-Interaction Retrieval of Remote Protein Homologs</h3>
+              <p class="pub-authors"><span class="me">Anshul Bagaria</span> <span class="muted">· sole author</span></p>
+              <p class="pub-meta">Preprint, arXiv (forthcoming), 2026.</p>
+              <p class="pub-links">
+                <a href="projects.html#cognate" class="internal">Project</a>
+              </p>
+              <details class="pub-more">
+                <summary>Summary</summary>
+                <p>
+                  Finding a protein's evolutionary relatives is a retrieval problem in which relevance is defined by shared
+                  ancestry. Alignment tools find close homologs but lose them as identity falls; protein language model
+                  embeddings reach further but discard explicit sequence evidence. Text retrieval learned to combine the two
+                  kinds of evidence, and COGNATE asks whether that recipe works for proteins: it fuses a sparse <em>k</em>-mer
+                  retriever with embedding search, rescores candidates by late interaction between residue-window embeddings,
+                  and re-ranks them with LambdaMART. On a clan-disjoint Pfam benchmark it beats every single retriever,
+                  exhaustive Smith–Waterman included (MAP 0.410 vs 0.387), with a lead that grows as the database grows; but a
+                  simpler rank fusion of alignment and embeddings does better still. On SCOPe, with every setting learned on
+                  Pfam, the order reverses and COGNATE leads clearly (0.619 vs 0.497), a gain that comes from late interaction.
+                  Family-specific token weighting and explicit evolutionary features add nothing measurable.
+                </p>
               </details>
             </div>
           </li>
@@ -282,7 +336,7 @@
           <li class="entry">
             <div class="entry-head"><h4>Quantifying and Mitigating Severity Bias in Clinical Text Generated by LLMs</h4><span class="date">2026</span></div>
             <p class="entry-role">M.Tech. thesis, IIT Madras · Advisor: Prof. Balaraman Ravindran</p>
-            <p>National finalist, INAE Innovative Students Project Award 2026. <a href="projects.html#severity">Project</a></p>
+            <p>National finalist, INAE Innovative Students Project Award 2026. The journal paper is <a href="#severity-bias">under review at npj Digital Medicine</a>. <a href="projects.html#severity">Project</a></p>
           </li>
         </ul>
       </section>
